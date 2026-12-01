@@ -3663,7 +3663,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401856870,2026,12,regular,2026-11-22T03:15:00.000Z,False,True,Arizona State,Big 12,27.0,Oklahoma State,Big 12,30.0,Mountain America Stadium,True
 401864541,2026,12,regular,2026-11-22T03:30:00.000Z,False,True,Nevada,Mountain West,16.0,Hawai'i,Mountain West,8.0,Mackay Stadium,True
 401860919,2026,12,regular,2026-11-22T03:30:00.000Z,False,True,Oregon State,Pac-12,31.0,Utah State,Pac-12,24.0,Reser Stadium,True
-401908999,2026,13,regular,2026-11-24T18:00:00.000Z,False,False,Concord,Mountain East,,Ferrum,Carolinas,,Callaghan Stadium,False
+401908999,2026,13,regular,2026-11-24T18:00:00.000Z,False,False,Concord,Mountain East,,Ferrum,Carolinas,,Callaghan Stadium,True
 401866470,2026,13,regular,2026-11-25T00:00:00.000Z,False,True,Eastern Michigan,Mid-American,17.0,Kent State,Mid-American,12.0,Rynearson Stadium,True
 401866471,2026,13,regular,2026-11-25T00:00:00.000Z,False,True,Western Michigan,Mid-American,24.0,Miami (OH),Mid-American,28.0,Waldo Stadium,True
 401868354,2026,13,regular,2026-11-26T20:00:00.000Z,False,False,Alabama State,SWAC,45.0,Tuskegee,SIAC,0.0,Hornet Stadium,True
