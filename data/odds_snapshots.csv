@@ -19524,3 +19524,26 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betmgm,-4.5,,57.5,,-200.0,165.0,2026-12-06T01:00:00Z,-110.0,-110.0
 2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betrivers,-5.5,,57.5,,-225.0,175.0,2026-12-06T01:00:00Z,-110.0,-107.0
 2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,bovada,-4.5,,57.5,,-200.0,170.0,2026-12-06T01:00:00Z,-112.0,-112.0
+2026-12-05T16:37:47.094881-05:00,cfbd,401869534,Indiana,UCLA,Bovada,-14.5,-14.0,40.0,39.5,-625.0,460.0,,,
+2026-12-05T16:37:47.094881-05:00,cfbd,401869534,Indiana,UCLA,DraftKings,-14.0,-13.5,39.5,39.5,-650.0,470.0,,,
+2026-12-05T16:37:47.094881-05:00,cfbd,401869532,UTSA,North Texas,DraftKings,-4.5,-7.5,57.5,53.5,-198.0,164.0,,,
+2026-12-05T16:37:47.094881-05:00,cfbd,401869532,UTSA,North Texas,Bovada,-4.5,-7.5,57.5,52.5,-300.0,250.0,,,
+2026-12-05T16:37:47.094881-05:00,cfbd,401934103,South Dakota,Northern Arizona,DraftKings,-7.5,-9.5,58.5,59.5,-352.0,265.0,,,
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,draftkings,-14.0,,39.5,,-650.0,470.0,2026-12-06T01:00:00Z,-110.0,-118.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,fanduel,-13.5,,40.5,,-710.0,520.0,2026-12-06T01:00:00Z,-124.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betonlineag,-14.0,,40.0,,-670.0,488.0,2026-12-06T01:00:00Z,-115.0,-116.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,lowvig,-14.0,,40.0,,-670.0,488.0,2026-12-06T01:00:00Z,-110.0,-115.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,mybookieag,-14.0,,40.0,,-636.0,453.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betmgm,-14.0,,40.5,,-650.0,525.0,2026-12-06T01:00:00Z,-110.0,-105.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betus,-14.0,,40.0,,-750.0,530.0,2026-12-06T01:00:00Z,-115.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betrivers,-14.5,,39.5,,-770.0,480.0,2026-12-06T01:00:00Z,-110.0,-114.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,bovada,-14.5,,41.0,,-750.0,525.0,2026-12-06T01:00:00Z,-108.0,-108.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,fanduel,-4.5,,57.5,,-200.0,164.0,2026-12-06T01:00:00Z,-110.0,-115.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,lowvig,-4.5,,58.0,,-195.0,170.0,2026-12-06T01:00:00Z,-104.0,-108.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betonlineag,-4.0,,58.0,,-195.0,170.0,2026-12-06T01:00:00Z,-119.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,draftkings,-4.5,,57.5,,-198.0,164.0,2026-12-06T01:00:00Z,-110.0,-115.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betus,-4.5,,58.0,,-200.0,170.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,mybookieag,-4.0,,58.0,,-204.0,171.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betmgm,-4.5,,57.5,,-200.0,165.0,2026-12-06T01:00:00Z,-108.0,-115.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betrivers,-4.5,,57.5,,-200.0,160.0,2026-12-06T01:00:00Z,-109.0,-115.0
+2026-12-05T16:37:47.338965-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,bovada,-4.5,,57.5,,-200.0,170.0,2026-12-06T01:00:00Z,-108.0,-115.0
