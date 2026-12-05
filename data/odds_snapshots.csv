@@ -19453,3 +19453,74 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-04T16:43:21.373796-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betus,-8.5,,44.0,,-330.0,270.0,2026-12-05T21:00:00Z,-110.0,-105.0
 2026-12-04T16:43:21.373796-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betrivers,-8.5,,43.5,,-375.0,280.0,2026-12-05T21:00:00Z,-108.0,-110.0
 2026-12-04T16:43:21.373796-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,bovada,-8.0,,44.0,,-330.0,265.0,2026-12-05T21:00:00Z,-112.0,-108.0
+2026-12-04T21:14:18.501268-05:00,cfbd,401869536,Buffalo,Toledo,Bovada,7.5,7.5,49.5,49.0,255.0,-310.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869536,Buffalo,Toledo,DraftKings,7.5,7.5,49.5,49.5,245.0,-305.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869545,Georgia,Texas,DraftKings,-7.5,-9.5,43.5,44.5,-345.0,275.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869545,Georgia,Texas,Bovada,-8.0,-9.0,43.5,44.5,-355.0,280.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869534,Indiana,UCLA,Bovada,-14.0,-14.0,38.5,39.5,-625.0,460.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869534,Indiana,UCLA,DraftKings,-14.0,-13.5,38.5,39.5,-650.0,470.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869532,UTSA,North Texas,DraftKings,-4.5,-7.5,57.5,53.5,-205.0,170.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401869532,UTSA,North Texas,Bovada,-4.5,-7.5,57.5,52.5,-300.0,250.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934104,Mercer,North Dakota,DraftKings,6.5,7.5,56.5,57.5,250.0,-331.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934110,Youngstown State,Tennessee Tech,DraftKings,-11.5,-11.5,62.5,62.5,-451.0,326.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934108,Lamar,Austin Peay,DraftKings,1.5,1.5,55.5,55.5,-101.0,-123.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934109,Stephen F. Austin,Lehigh,DraftKings,-17.5,-16.5,50.5,51.5,-800.0,509.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934105,Montana State,Harvard,DraftKings,-19.5,-18.5,55.5,56.5,-1320.0,710.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934107,South Dakota State,Weber State,DraftKings,-21.0,-20.5,62.5,59.5,-1420.0,740.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401934106,Tarleton State,Montana,DraftKings,-7.0,-6.5,68.5,67.5,-266.0,206.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401858318,Miami,Wake Forest,DraftKings,-3.0,-3.0,57.5,56.5,-155.0,130.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401858318,Miami,Wake Forest,Bovada,-3.0,-3.0,58.0,58.5,-163.0,138.0,,,
+2026-12-04T21:14:18.501268-05:00,cfbd,401872642,Prairie View A&M,Alabama A&M,DraftKings,-1.5,-1.5,49.5,50.5,-132.0,106.0,,,
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,fanduel,-9.5,,37.5,,-400.0,320.0,2026-12-05T02:15:00Z,-110.0,-106.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,draftkings,-9.5,,37.5,,-355.0,280.0,2026-12-05T02:15:00Z,-115.0,-112.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,betonlineag,-9.5,,37.5,,-350.0,280.0,2026-12-05T02:15:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,lowvig,-9.5,,37.5,,-360.0,289.0,2026-12-05T02:15:00Z,-111.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,mybookieag,-9.5,,37.5,,-333.0,260.0,2026-12-05T02:15:00Z,-111.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,betmgm,-9.5,,37.5,,-375.0,300.0,2026-12-05T02:15:00Z,-110.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,betus,-9.5,,37.5,,-360.0,290.0,2026-12-05T02:15:00Z,-115.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401874049,New Mexico Lobos,North Dakota State Bison,bovada,-10.0,,37.5,,-370.0,290.0,2026-12-05T02:15:00Z,-105.0,-112.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,fanduel,7.5,,49.5,,245.0,-310.0,2026-12-05T17:00:00Z,-108.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,draftkings,7.5,,49.5,,245.0,-305.0,2026-12-05T17:00:00Z,-110.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,mybookieag,7.5,,49.0,,246.0,-319.0,2026-12-05T17:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,betonlineag,7.5,,49.0,,263.0,-325.0,2026-12-05T17:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,lowvig,7.5,,49.0,,263.0,-325.0,2026-12-05T17:00:00Z,-107.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,betmgm,7.5,,49.5,,250.0,-300.0,2026-12-05T17:00:00Z,-108.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,betus,7.5,,49.0,,265.0,-325.0,2026-12-05T17:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,betrivers,7.0,,49.5,,230.0,-305.0,2026-12-05T17:00:00Z,-106.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869536,Buffalo Bulls,Toledo Rockets,bovada,7.5,,49.5,,260.0,-320.0,2026-12-05T17:00:00Z,-108.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,fanduel,-2.5,,57.5,,-152.0,128.0,2026-12-05T17:00:00Z,-124.0,-104.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,draftkings,-3.0,,57.5,,-155.0,130.0,2026-12-05T17:00:00Z,-110.0,-112.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,betonlineag,-3.0,,58.0,,-153.0,133.0,2026-12-05T17:00:00Z,-108.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,lowvig,-3.0,,58.0,,-153.0,133.0,2026-12-05T17:00:00Z,-104.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,betus,-3.0,,58.0,,-155.0,134.0,2026-12-05T17:00:00Z,-108.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,betmgm,-3.0,,57.5,,-155.0,130.0,2026-12-05T17:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,betrivers,-3.5,,56.5,,-175.0,138.0,2026-12-05T17:00:00Z,-104.0,-115.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,mybookieag,-3.0,,58.0,,-158.0,129.0,2026-12-05T17:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401858318,Miami Hurricanes,Wake Forest Demon Deacons,bovada,-3.0,,58.0,,-160.0,135.0,2026-12-05T17:00:00Z,-112.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,draftkings,-7.5,,43.5,,-345.0,275.0,2026-12-05T21:00:00Z,-115.0,-112.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,fanduel,-7.5,,43.5,,-345.0,275.0,2026-12-05T21:00:00Z,-120.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,mybookieag,-8.0,,44.0,,-335.0,260.0,2026-12-05T21:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,lowvig,-8.5,,44.0,,-330.0,267.0,2026-12-05T21:00:00Z,-101.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betonlineag,-8.5,,44.0,,-330.0,267.0,2026-12-05T21:00:00Z,-105.0,-107.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betmgm,-8.0,,43.5,,-325.0,270.0,2026-12-05T21:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betus,-8.5,,44.0,,-330.0,270.0,2026-12-05T21:00:00Z,-110.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,betrivers,-8.5,,43.5,,-375.0,280.0,2026-12-05T21:00:00Z,-108.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869545,Georgia Bulldogs,Texas Longhorns,bovada,-8.0,,43.5,,-330.0,265.0,2026-12-05T21:00:00Z,-112.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,draftkings,-14.0,,38.5,,-650.0,470.0,2026-12-06T01:00:00Z,-110.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,fanduel,-13.5,,38.5,,-670.0,490.0,2026-12-06T01:00:00Z,-115.0,-114.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betonlineag,-14.0,,38.0,,-650.0,476.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,lowvig,-14.0,,38.0,,-650.0,476.0,2026-12-06T01:00:00Z,-106.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,mybookieag,-14.0,,38.0,,-680.0,453.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betmgm,-14.0,,38.5,,-700.0,525.0,2026-12-06T01:00:00Z,-110.0,-105.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betus,-14.0,,38.0,,-650.0,475.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,betrivers,-15.0,,38.5,,-770.0,480.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869534,Indiana Hoosiers,UCLA Bruins,bovada,-14.0,,38.5,,-700.0,500.0,2026-12-06T01:00:00Z,-112.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,fanduel,-4.5,,57.5,,-200.0,164.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,lowvig,-4.5,,57.5,,-195.0,170.0,2026-12-06T01:00:00Z,-106.0,-108.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betonlineag,-4.5,,57.5,,-195.0,170.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,draftkings,-4.5,,57.5,,-205.0,170.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betus,-4.5,,57.5,,-200.0,170.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,mybookieag,-5.0,,57.5,,-210.0,168.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betmgm,-4.5,,57.5,,-200.0,165.0,2026-12-06T01:00:00Z,-110.0,-110.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,betrivers,-5.5,,57.5,,-225.0,175.0,2026-12-06T01:00:00Z,-110.0,-107.0
+2026-12-04T21:14:18.737419-05:00,odds_api,401869532,UTSA Roadrunners,North Texas Mean Green,bovada,-4.5,,57.5,,-200.0,170.0,2026-12-06T01:00:00Z,-112.0,-112.0

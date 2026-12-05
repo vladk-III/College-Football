@@ -3772,30 +3772,30 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401869534,2026,14,Indiana,UCLA,Lucas Oil Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401869532,2026,14,UTSA,North Texas,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
 401934103,2026,14,South Dakota,Northern Arizona,DakotaDome,72.0,,,0.0,0.0,,0.0,Dome,True
-401862844,2026,15,Army,Navy,MetLife Stadium,48.9,,53.0,0.0,,,8.6,,False
-401869535,2026,14,Liberty,Jacksonville State,Williams Stadium (VA),55.5,,98.0,0.0,,,2.2,,False
-401869546,2026,14,Georgia Southern,Louisiana Tech,Allen E. Paulson Stadium,72.9,,86.0,0.0,,,4.5,,False
-401869542,2026,14,Boise State,San Diego State,Albertsons Stadium,38.3,,83.0,0.0,,,11.4,,False
-401874049,2026,14,New Mexico,North Dakota State,University Stadium (NM),44.7,,64.0,0.0,,,5.4,,False
-401937273,2026,14,SUNY Cortland,Merchant Marine,Stadium Red Field,62.2,,77.0,0.0,,,13.3,,False
-401937280,2026,14,Endicott,Springfield,Hempstead Stadium,55.4,,88.0,0.0,,,9.6,,False
-401858318,2026,14,Miami,Wake Forest,Bank of America Stadium,66.8,,91.0,0.0,,,3.4,,False
-401934104,2026,14,Mercer,North Dakota,Five Star Stadium at the Moye Complex,71.6,,88.0,0.0,,,7.1,,False
-401934110,2026,14,Youngstown State,Tennessee Tech,Stambaugh Stadium,57.9,,85.0,0.0,,,8.5,,False
-401937275,2026,14,Baldwin Wallace,Utica,George Finnie Stadium,56.6,,89.0,0.0,,,8.5,,False
-401937277,2026,14,Wheaton (IL),Christopher Newport,McCully Stadium,50.3,,98.0,0.0,,,6.3,,False
-401937293,2026,14,Slippery Rock,Kutztown,Mihalik-Thompson Stadium,56.9,,85.0,0.0,,,10.5,,False
-401937276,2026,14,Saint John's (MN),DePauw,Clemens Stadium,37.6,,94.0,0.0,,,9.0,,False
-401937274,2026,14,Wisconsin Platteville,Hardin Simmons,Ralph E. Davis Pioneer Stadium,44.5,,94.0,0.0,,,9.0,,False
-401937294,2026,14,Ferris State,Michigan Tech,Top Taggart Field,47.4,,86.0,0.0,,,8.7,,False
-401937295,2026,14,UNC Pembroke,Carson Newman,Grace P. Johnson Stadium,71.9,,89.0,0.0,,,7.8,,False
-401937278,2026,14,Wisconsin Whitewater,Mary Hardin Baylor,Perkins Stadium,46.1,,96.0,0.016,,,10.0,,False
-401872642,2026,14,Prairie View A&M,Alabama A&M,Panther Stadium,76.0,,86.0,0.0,,,14.8,,False
-401934108,2026,14,Lamar,Austin Peay,Provost Umphrey Stadium,75.5,,86.0,0.0,,,9.1,,False
-401934109,2026,14,Stephen F. Austin,Lehigh,Homer Bryce Stadium,75.3,,88.0,0.0,,,11.4,,False
-401935694,2026,14,Northeastern State,Chadron State,Gable Field at Doc Wadley Stadium,68.8,,51.0,0.0,,,9.2,,False
-401937297,2026,14,CSU Pueblo,Harding,Neta and Eddie DeRose ThunderBowl,37.3,,99.0,0.0,,,0.4,,False
-401934107,2026,14,South Dakota State,Weber State,Dana J. Dykhouse Stadium,40.2,,98.0,0.0,,,5.0,,False
-401934105,2026,14,Montana State,Harvard,Bobcat Stadium,30.0,,95.0,0.0,,,4.0,,False
-401937279,2026,14,Linfield,Wartburg,Maxwell Field,46.4,,93.0,0.0,,,1.9,,False
-401934106,2026,14,Tarleton State,Montana,"Memorial Stadium (Stephenville, TX)",70.6,,88.0,0.0,,,12.0,,False
+401862844,2026,15,Army,Navy,MetLife Stadium,49.8,,45.0,0.0,,,7.3,,False
+401869535,2026,14,Liberty,Jacksonville State,Williams Stadium (VA),56.6,,97.0,0.0,,,1.5,,False
+401869546,2026,14,Georgia Southern,Louisiana Tech,Allen E. Paulson Stadium,74.5,,90.0,0.0,,,3.8,,False
+401869542,2026,14,Boise State,San Diego State,Albertsons Stadium,38.7,,83.0,0.0,,,8.1,,False
+401874049,2026,14,New Mexico,North Dakota State,University Stadium (NM),42.9,,73.0,0.0,,,5.6,,False
+401937273,2026,14,SUNY Cortland,Merchant Marine,Stadium Red Field,63.5,,77.0,0.0,,,11.7,,False
+401937280,2026,14,Endicott,Springfield,Hempstead Stadium,53.9,,90.0,0.0,,,9.7,,False
+401858318,2026,14,Miami,Wake Forest,Bank of America Stadium,66.1,,93.0,0.0,,,4.3,,False
+401934104,2026,14,Mercer,North Dakota,Five Star Stadium at the Moye Complex,71.5,,89.0,0.0,,,4.6,,False
+401934110,2026,14,Youngstown State,Tennessee Tech,Stambaugh Stadium,56.5,,88.0,0.0,,,6.7,,False
+401937275,2026,14,Baldwin Wallace,Utica,George Finnie Stadium,57.0,,91.0,0.0,,,6.7,,False
+401937277,2026,14,Wheaton (IL),Christopher Newport,McCully Stadium,51.3,,97.0,0.0,,,5.4,,False
+401937293,2026,14,Slippery Rock,Kutztown,Mihalik-Thompson Stadium,54.9,,91.0,0.0,,,6.5,,False
+401937276,2026,14,Saint John's (MN),DePauw,Clemens Stadium,38.7,,96.0,0.0,,,8.1,,False
+401937274,2026,14,Wisconsin Platteville,Hardin Simmons,Ralph E. Davis Pioneer Stadium,45.7,,93.0,0.0,,,10.4,,False
+401937294,2026,14,Ferris State,Michigan Tech,Top Taggart Field,46.6,,91.0,0.0,,,10.3,,False
+401937295,2026,14,UNC Pembroke,Carson Newman,Grace P. Johnson Stadium,71.3,,90.0,0.0,,,8.4,,False
+401937278,2026,14,Wisconsin Whitewater,Mary Hardin Baylor,Perkins Stadium,46.6,,94.0,0.016,,,9.4,,False
+401872642,2026,14,Prairie View A&M,Alabama A&M,Panther Stadium,77.1,,88.0,0.0,,,14.2,,False
+401934108,2026,14,Lamar,Austin Peay,Provost Umphrey Stadium,75.3,,87.0,0.0,,,8.7,,False
+401934109,2026,14,Stephen F. Austin,Lehigh,Homer Bryce Stadium,73.6,,91.0,0.016,,,14.5,,False
+401935694,2026,14,Northeastern State,Chadron State,Gable Field at Doc Wadley Stadium,71.1,,46.0,0.0,,,11.1,,False
+401937279,2026,14,Linfield,Wartburg,Maxwell Field,48.9,,90.0,0.0,,,2.2,,False
+401934107,2026,14,South Dakota State,Weber State,Dana J. Dykhouse Stadium,40.8,,97.0,0.0,,,3.0,,False
+401934105,2026,14,Montana State,Harvard,Bobcat Stadium,30.7,,95.0,0.016,,,6.8,,False
+401937297,2026,14,CSU Pueblo,Harding,Neta and Eddie DeRose ThunderBowl,42.7,,81.0,0.0,,,5.6,,False
+401934106,2026,14,Tarleton State,Montana,"Memorial Stadium (Stephenville, TX)",76.9,,56.0,0.0,,,19.0,,False
