@@ -3769,34 +3769,34 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401864547,2026,13,regular,2026-11-29T04:00:00.000Z,False,False,Hawai'i,Mountain West,16.0,Sacramento State,Mid-American,13.0,Clarence T.C. Ching Athletics Complex,True
 401869535,2026,14,regular,2026-12-04T23:00:00.000Z,False,False,Liberty,Conference USA,17.0,Jacksonville State,Conference USA,20.0,Williams Stadium (VA),True
 401869546,2026,14,regular,2026-12-05T00:00:00.000Z,False,False,Georgia Southern,Sun Belt,41.0,Louisiana Tech,Sun Belt,17.0,Allen E. Paulson Stadium,True
-401869533,2026,14,regular,2026-12-05T01:00:00.000Z,True,False,Utah,Big 12,34.0,Texas Tech,Big 12,33.0,AT&T Stadium,True
 401869542,2026,14,regular,2026-12-05T01:00:00.000Z,False,False,Boise State,Pac-12,28.0,San Diego State,Pac-12,17.0,Albertsons Stadium,True
+401869533,2026,14,regular,2026-12-05T01:00:00.000Z,True,False,Utah,Big 12,34.0,Texas Tech,Big 12,33.0,AT&T Stadium,True
 401874049,2026,14,regular,2026-12-05T02:00:00.000Z,False,False,New Mexico,Mountain West,30.0,North Dakota State,Mountain West,27.0,University Stadium (NM),True
-401937280,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Endicott,Commonwealth Coast,28.0,Springfield,NEWMAC,21.0,Hempstead Stadium,True
-401869536,2026,14,regular,2026-12-05T17:00:00.000Z,True,False,Buffalo,Mid-American,16.0,Toledo,Mid-American,17.0,Ford Field,True
-401934104,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Mercer,Southern,55.0,North Dakota,MVFC,14.0,Five Star Stadium at the Moye Complex,True
 401934110,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Youngstown State,MVFC,38.0,Tennessee Tech,Southern,35.0,Stambaugh Stadium,True
+401937280,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Endicott,Commonwealth Coast,28.0,Springfield,NEWMAC,21.0,Hempstead Stadium,True
 401937273,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,SUNY Cortland,Empire 8,42.0,Merchant Marine,NEWMAC,20.0,Stadium Red Field,True
+401869536,2026,14,regular,2026-12-05T17:00:00.000Z,True,False,Buffalo,Mid-American,16.0,Toledo,Mid-American,17.0,Ford Field,True
 401937275,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Baldwin Wallace,Ohio,59.0,Utica,Empire 8,21.0,George Finnie Stadium,True
-401935693,2026,14,regular,2026-12-05T17:00:00.000Z,True,False,Southeastern Oklahoma State,Great American,7.0,Central Missouri,Mid America,28.0,Community National Bank and Trust Stadium,True
 401858318,2026,14,regular,2026-12-05T17:00:00.000Z,True,False,Miami,ACC,31.0,Wake Forest,ACC,34.0,Bank of America Stadium,True
-401937294,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Ferris State,GLIAC,35.0,Michigan Tech,GLIAC,13.0,Top Taggart Field,True
-401935694,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Northeastern State,Independent DII,48.0,Chadron State,Rocky Mountain,34.0,Gable Field at Doc Wadley Stadium,True
+401935693,2026,14,regular,2026-12-05T17:00:00.000Z,True,False,Southeastern Oklahoma State,Great American,7.0,Central Missouri,Mid America,28.0,Community National Bank and Trust Stadium,True
+401934104,2026,14,regular,2026-12-05T17:00:00.000Z,False,False,Mercer,Southern,55.0,North Dakota,MVFC,14.0,Five Star Stadium at the Moye Complex,True
 401937293,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Slippery Rock,Pennsylvania State Athletic,35.0,Kutztown,Pennsylvania State Athletic,23.0,Mihalik-Thompson Stadium,True
+401937294,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Ferris State,GLIAC,35.0,Michigan Tech,GLIAC,13.0,Top Taggart Field,True
 401937274,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Wisconsin Platteville,Wisconsin,34.0,Hardin Simmons,American Southwest,23.0,Ralph E. Davis Pioneer Stadium,True
 401937276,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Saint John's (MN),Minnesota,45.0,DePauw,North Coast,14.0,Clemens Stadium,True
 401937277,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Wheaton (IL),CCIW,34.0,Christopher Newport,New Jersey,10.0,McCully Stadium,True
 401937278,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Wisconsin Whitewater,Wisconsin,24.0,Mary Hardin Baylor,American Southwest,10.0,Perkins Stadium,True
 401937295,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,UNC Pembroke,Carolinas,62.0,Carson Newman,South Atlantic,59.0,Grace P. Johnson Stadium,True
-401934109,2026,14,regular,2026-12-05T19:00:00.000Z,False,False,Stephen F. Austin,Southland,52.0,Lehigh,Patriot,7.0,Homer Bryce Stadium,True
-401872642,2026,14,regular,2026-12-05T19:00:00.000Z,False,False,Prairie View A&M,SWAC,59.0,Alabama A&M,SWAC,57.0,Panther Stadium,True
+401935694,2026,14,regular,2026-12-05T18:00:00.000Z,False,False,Northeastern State,Independent DII,48.0,Chadron State,Rocky Mountain,34.0,Gable Field at Doc Wadley Stadium,True
 401934108,2026,14,regular,2026-12-05T19:00:00.000Z,False,False,Lamar,Southland,37.0,Austin Peay,UAC,43.0,Provost Umphrey Stadium,True
-401937297,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,CSU Pueblo,Rocky Mountain,0.0,Harding,Great American,45.0,Neta and Eddie DeRose ThunderBowl,True
-401934105,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,Montana State,Big Sky,48.0,Harvard,Ivy,19.0,Bobcat Stadium,True
-401934107,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,South Dakota State,MVFC,62.0,Weber State,Big Sky,27.0,Dana J. Dykhouse Stadium,True
+401872642,2026,14,regular,2026-12-05T19:00:00.000Z,False,False,Prairie View A&M,SWAC,59.0,Alabama A&M,SWAC,57.0,Panther Stadium,True
+401934109,2026,14,regular,2026-12-05T19:00:00.000Z,False,False,Stephen F. Austin,Southland,52.0,Lehigh,Patriot,7.0,Homer Bryce Stadium,True
 401937279,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,Linfield,Northwest,30.0,Wartburg,American Rivers,20.0,Maxwell Field,True
+401937297,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,CSU Pueblo,Rocky Mountain,0.0,Harding,Great American,45.0,Neta and Eddie DeRose ThunderBowl,True
+401934107,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,South Dakota State,MVFC,62.0,Weber State,Big Sky,27.0,Dana J. Dykhouse Stadium,True
+401934105,2026,14,regular,2026-12-05T20:00:00.000Z,False,False,Montana State,Big Sky,48.0,Harvard,Ivy,19.0,Bobcat Stadium,True
 401869545,2026,14,regular,2026-12-05T21:00:00.000Z,True,False,Georgia,SEC,34.0,Texas,SEC,17.0,Mercedes-Benz Stadium,True
 401934106,2026,14,regular,2026-12-05T21:00:00.000Z,False,False,Tarleton State,UAC,49.0,Montana,Big Sky,14.0,"Memorial Stadium (Stephenville, TX)",True
-401869532,2026,14,regular,2026-12-06T01:00:00.000Z,False,False,UTSA,American Athletic,,North Texas,American Athletic,,Alamodome,False
-401869534,2026,14,regular,2026-12-06T01:00:00.000Z,True,False,Indiana,Big Ten,,UCLA,Big Ten,,Lucas Oil Stadium,False
-401934103,2026,14,regular,2026-12-06T03:00:00.000Z,False,False,South Dakota,MVFC,,Northern Arizona,Big Sky,,DakotaDome,False
+401869532,2026,14,regular,2026-12-06T01:00:00.000Z,False,False,UTSA,American Athletic,39.0,North Texas,American Athletic,38.0,Alamodome,True
+401869534,2026,14,regular,2026-12-06T01:00:00.000Z,True,False,Indiana,Big Ten,31.0,UCLA,Big Ten,21.0,Lucas Oil Stadium,True
+401934103,2026,14,regular,2026-12-06T03:00:00.000Z,False,False,South Dakota,MVFC,35.0,Northern Arizona,Big Sky,28.0,DakotaDome,True
