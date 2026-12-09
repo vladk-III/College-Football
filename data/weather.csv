@@ -3793,9 +3793,9 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401869532,2026,14,UTSA,North Texas,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
 401869534,2026,14,Indiana,UCLA,Lucas Oil Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401934103,2026,14,South Dakota,Northern Arizona,DakotaDome,72.0,,,0.0,0.0,,0.0,Dome,True
-401862844,2026,15,Army,Navy,MetLife Stadium,48.8,,39.0,0.0,,,8.2,,False
 401937297,2026,14,CSU Pueblo,Harding,Neta and Eddie DeRose ThunderBowl,40.5,,89.0,0.0,,,3.9,,False
 401934105,2026,14,Montana State,Harvard,Bobcat Stadium,33.4,,83.0,0.0,,,6.5,,False
 401934107,2026,14,South Dakota State,Weber State,Dana J. Dykhouse Stadium,40.9,,96.0,0.0,,,5.5,,False
 401937279,2026,14,Linfield,Wartburg,Maxwell Field,47.8,,93.0,0.0,,,1.7,,False
 401934106,2026,14,Tarleton State,Montana,"Memorial Stadium (Stephenville, TX)",78.5,,66.0,0.0,,,15.4,,False
+401862844,2026,15,Army,Navy,MetLife Stadium,45.7,,40.0,0.0,,,12.0,,False
