@@ -455,7 +455,6 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401856661,2026,1,regular,2026-09-06T23:30:00.000Z,True,False,Ole Miss,SEC,41.0,Louisville,ACC,38.0,Nissan Stadium,True
 401858438,2026,1,regular,2026-09-06T23:30:00.000Z,True,False,Notre Dame,FBS Independents,41.0,Wisconsin,Big Ten,13.0,Lambeau Field,True
 401858212,2026,1,regular,2026-09-07T23:30:00.000Z,False,True,Florida State,ACC,24.0,SMU,ACC,27.0,Doak Campbell Stadium,True
-401862844,2026,15,regular,2026-12-12T20:00:00.000Z,True,True,Army,American Athletic,,Navy,American Athletic,,MetLife Stadium,False
 401906516,2026,2,regular,2026-09-10T23:00:00.000Z,False,True,Northwestern (OK),Great American,29.0,Arkansas Tech,Great American,34.0,Ranger Field,True
 401907622,2026,2,regular,2026-09-10T23:00:00.000Z,False,False,West Virginia Wesleyan,Mountain East,14.0,Shippensburg,Pennsylvania State Athletic,24.0,Cebe Ross Field,True
 401909126,2026,2,regular,2026-09-10T23:00:00.000Z,False,True,Denison,North Coast,50.0,Oberlin,North Coast,0.0,Deeds Field-Piper Stadium,True
@@ -3800,3 +3799,14 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401869532,2026,14,regular,2026-12-06T01:00:00.000Z,False,False,UTSA,American Athletic,39.0,North Texas,American Athletic,38.0,Alamodome,True
 401869534,2026,14,regular,2026-12-06T01:00:00.000Z,True,False,Indiana,Big Ten,31.0,UCLA,Big Ten,21.0,Lucas Oil Stadium,True
 401934103,2026,14,regular,2026-12-06T03:00:00.000Z,False,False,South Dakota,MVFC,35.0,Northern Arizona,Big Sky,28.0,DakotaDome,True
+401934111,2026,15,regular,2026-12-12T02:00:00.000Z,False,False,Montana State,Big Sky,,Mercer,Southern,,Bobcat Stadium,False
+401934112,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,South Dakota State,MVFC,,Youngstown State,MVFC,,Dana J. Dykhouse Stadium,False
+401938678,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,Ferris State,GLIAC,,UNC Pembroke,Carolinas,,Top Taggart Field,False
+401938639,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,Baldwin Wallace,Ohio,,Wisconsin Platteville,Wisconsin,,George Finnie Stadium,False
+401938641,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,SUNY Cortland,Empire 8,,Endicott,Commonwealth Coast,,Stadium Red Field,False
+401938640,2026,15,regular,2026-12-12T18:00:00.000Z,False,False,Wisconsin Whitewater,Wisconsin,,Saint John's (MN),Minnesota,,Perkins Stadium,False
+401938638,2026,15,regular,2026-12-12T18:00:00.000Z,False,False,Wheaton (IL),CCIW,,Linfield,Northwest,,McCully Stadium,False
+401862844,2026,15,regular,2026-12-12T20:00:00.000Z,True,True,Army,American Athletic,,Navy,American Athletic,,MetLife Stadium,False
+401934114,2026,15,regular,2026-12-12T20:00:00.000Z,False,False,Stephen F. Austin,Southland,,Austin Peay,UAC,,Homer Bryce Stadium,False
+401938677,2026,15,regular,2026-12-12T20:30:00.000Z,False,False,Slippery Rock,Pennsylvania State Athletic,,Harding,Great American,,Mihalik-Thompson Stadium,False
+401934113,2026,15,regular,2026-12-13T00:45:00.000Z,False,False,Tarleton State,UAC,,South Dakota,MVFC,,"Memorial Stadium (Stephenville, TX)",False
