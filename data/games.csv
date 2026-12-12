@@ -3799,7 +3799,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401869532,2026,14,regular,2026-12-06T01:00:00.000Z,False,False,UTSA,American Athletic,39.0,North Texas,American Athletic,38.0,Alamodome,True
 401869534,2026,14,regular,2026-12-06T01:00:00.000Z,True,False,Indiana,Big Ten,31.0,UCLA,Big Ten,21.0,Lucas Oil Stadium,True
 401934103,2026,14,regular,2026-12-06T03:00:00.000Z,False,False,South Dakota,MVFC,35.0,Northern Arizona,Big Sky,28.0,DakotaDome,True
-401934111,2026,15,regular,2026-12-12T02:00:00.000Z,False,False,Montana State,Big Sky,,Mercer,Southern,,Bobcat Stadium,False
+401934111,2026,15,regular,2026-12-12T02:00:00.000Z,False,False,Montana State,Big Sky,45.0,Mercer,Southern,3.0,Bobcat Stadium,True
 401934112,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,South Dakota State,MVFC,,Youngstown State,MVFC,,Dana J. Dykhouse Stadium,False
 401938678,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,Ferris State,GLIAC,,UNC Pembroke,Carolinas,,Top Taggart Field,False
 401938639,2026,15,regular,2026-12-12T17:00:00.000Z,False,False,Baldwin Wallace,Ohio,,Wisconsin Platteville,Wisconsin,,George Finnie Stadium,False
