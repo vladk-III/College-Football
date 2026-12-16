@@ -19580,3 +19580,5 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-15T06:15:17.737431-05:00,odds_api,401874404,North Texas Mean Green,Buffalo Bulls,bovada,-13.5,,57.0,,-480.0,365.0,2026-12-16T02:00:00Z,-110.0,-110.0
 2026-12-15T06:15:17.737431-05:00,odds_api,401874404,North Texas Mean Green,Buffalo Bulls,draftkings,-12.5,,57.5,,-440.0,340.0,2026-12-16T02:00:00Z,-112.0,-108.0
 2026-12-15T06:15:17.737431-05:00,odds_api,401874404,North Texas Mean Green,Buffalo Bulls,betmgm,-12.5,,57.5,,-450.0,350.0,2026-12-16T02:00:00Z,-110.0,-108.0
+2026-12-16T01:49:51.120110-05:00,cfbd,401932016,Fresno State,South Alabama,Bovada,-4.0,-6.0,55.5,55.5,-230.0,190.0,,,
+2026-12-16T01:49:51.120110-05:00,cfbd,401932016,Fresno State,South Alabama,DraftKings,-4.0,-6.0,55.5,55.5,-175.0,145.0,,,
