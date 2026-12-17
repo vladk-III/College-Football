@@ -19596,3 +19596,23 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,bovada,2.0,,68.5,,107.0,-127.0,2026-12-18T16:00:00Z,-110.0,-110.0
 2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,draftkings,2.5,,68.5,,110.0,-130.0,2026-12-18T16:00:00Z,-112.0,-108.0
 2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betmgm,2.0,,68.5,,105.0,-125.0,2026-12-18T16:00:00Z,-108.0,-110.0
+2026-12-17T18:20:32.851079-05:00,cfbd,401874406,Alabama,Cincinnati,DraftKings,-16.5,-11.5,54.5,54.5,-675.0,490.0,,,
+2026-12-17T18:20:32.851079-05:00,cfbd,401874406,Alabama,Cincinnati,Bovada,-16.0,-11.0,54.5,54.5,-480.0,365.0,,,
+2026-12-17T18:20:32.851079-05:00,cfbd,401874405,Florida Atlantic,UConn,Bovada,1.5,4.0,69.0,65.5,167.0,-195.0,,,
+2026-12-17T18:20:32.851079-05:00,cfbd,401874405,Florida Atlantic,UConn,DraftKings,1.5,3.0,69.5,65.5,105.0,-125.0,,,
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,fanduel,1.5,,69.5,,105.0,-126.0,2026-12-18T16:00:00Z,-105.0,-110.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,lowvig,2.0,,69.5,,107.0,-127.0,2026-12-18T16:00:00Z,-106.0,-108.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betonlineag,2.0,,69.5,,107.0,-127.0,2026-12-18T16:00:00Z,-110.0,-110.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betrivers,2.0,,68.5,,100.0,-124.0,2026-12-18T16:00:00Z,-113.0,-113.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betus,2.0,,69.0,,105.0,-125.0,2026-12-18T16:00:00Z,-110.0,-114.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,bovada,1.5,,69.0,,100.0,-120.0,2026-12-18T16:00:00Z,-112.0,-112.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,draftkings,1.5,,69.5,,105.0,-125.0,2026-12-18T16:00:00Z,-105.0,-108.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betmgm,2.0,,69.5,,105.0,-125.0,2026-12-18T16:00:00Z,-110.0,-108.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,fanduel,-16.5,,54.5,,-800.0,540.0,2026-12-18T19:30:00Z,-110.0,-115.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,lowvig,-16.5,,54.5,,-650.0,476.0,2026-12-18T19:30:00Z,-106.0,-114.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,betonlineag,-16.5,,54.5,,-650.0,476.0,2026-12-18T19:30:00Z,-110.0,-115.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,betrivers,-16.5,,54.5,,-770.0,500.0,2026-12-18T19:30:00Z,-114.0,-112.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,betus,-16.5,,54.5,,-630.0,465.0,2026-12-18T19:30:00Z,-110.0,-115.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,draftkings,-16.5,,54.5,,-675.0,490.0,2026-12-18T19:30:00Z,-110.0,-115.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,bovada,-16.0,,54.5,,-650.0,475.0,2026-12-18T19:30:00Z,-112.0,-110.0
+2026-12-17T18:20:33.062348-05:00,odds_api,401874406,Alabama Crimson Tide,Cincinnati Bearcats,betmgm,-16.0,,54.5,,-650.0,500.0,2026-12-18T19:30:00Z,-110.0,-112.0

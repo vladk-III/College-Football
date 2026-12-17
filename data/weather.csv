@@ -3812,17 +3812,6 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874403,2026,1,Tulsa,Kennesaw State,Cramton Bowl,45.1,,56.0,0.0,,,9.7,,False
 401874404,2026,1,North Texas,Buffalo,Ford Center At The Star,,,,,,,,,False
 401932016,2026,1,Fresno State,South Alabama,Hiram Bithorn Stadium,,,,,,,,,False
-401942206,2026,1,Ferris State,Harding,McKinney ISD Stadium,,,,,,,,,False
-401874409,2026,1,Miami (OH),Delaware,Juan Ramón Loubriel Stadium,,,,,,,,,False
-401874412,2026,1,Jacksonville State,Louisiana,Caesars Superdome,72.0,,,0.0,0.0,,0.0,Dome,True
-401874414,2026,1,New Mexico,Liberty,Ford Center At The Star,,,,,,,,,False
-401874426,2026,1,Oregon,Houston,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
-401874430,2026,1,Ole Miss,USC,Allegiant Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
-401874431,2026,1,Missouri,Baylor,NRG Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
-401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,,,,,,,,,False
-401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,,,,,,,,,False
-401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,,,,,,,,,False
-401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,,,,,,,,,False
 401874405,2026,1,Florida Atlantic,UConn,FAU Stadium,72.5,,89.0,0.016,,,15.2,,False
 401874406,2026,1,Alabama,Cincinnati,Raymond James Stadium,56.9,,79.0,0.0,,,6.3,,False
 401874295,2026,1,BYU,Indiana,LaVell Edwards Stadium,39.8,,31.0,0.0,,,2.1,,False
@@ -3854,3 +3843,14 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874428,2026,1,Kentucky,Penn State,Nissan Stadium,47.7,,56.0,0.0,,,8.8,,False
 401874429,2026,1,Nebraska,Florida,Raymond James Stadium,65.2,,60.0,0.0,,,13.3,,False
 401874396,2026,1,UCLA,SMU,Sun Bowl,53.8,,21.0,0.0,,,3.6,,False
+401942206,2026,1,Ferris State,Harding,McKinney ISD Stadium,,,,,,,,,False
+401874409,2026,1,Miami (OH),Delaware,Juan Ramón Loubriel Stadium,,,,,,,,,False
+401874412,2026,1,Jacksonville State,Louisiana,Caesars Superdome,72.0,,,0.0,0.0,,0.0,Dome,True
+401874414,2026,1,New Mexico,Liberty,Ford Center At The Star,,,,,,,,,False
+401874426,2026,1,Oregon,Houston,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
+401874430,2026,1,Ole Miss,USC,Allegiant Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
+401874431,2026,1,Missouri,Baylor,NRG Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
+401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,,,,,,,,,False
+401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,,,,,,,,,False
+401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,,,,,,,,,False
+401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,,,,,,,,,False
