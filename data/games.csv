@@ -3813,7 +3813,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874421,2026,1,postseason,2026-12-12T17:00:00.000Z,True,False,South Carolina State,MEAC,34.0,Prairie View A&M,SWAC,51.0,Mercedes-Benz Stadium,True
 401874403,2026,1,postseason,2026-12-15T22:30:00.000Z,True,False,Tulsa,American Athletic,29.0,Kennesaw State,Conference USA,23.0,Cramton Bowl,True
 401874404,2026,1,postseason,2026-12-16T02:00:00.000Z,True,False,North Texas,American Athletic,44.0,Buffalo,Mid-American,35.0,Ford Center At The Star,True
-401932016,2026,1,postseason,2026-12-17T00:30:00.000Z,True,False,Fresno State,Pac-12,,South Alabama,Sun Belt,,Hiram Bithorn Stadium,False
+401932016,2026,1,postseason,2026-12-17T00:30:00.000Z,True,False,Fresno State,Pac-12,38.0,South Alabama,Sun Belt,7.0,Hiram Bithorn Stadium,True
 401874405,2026,1,postseason,2026-12-18T16:00:00.000Z,False,False,Florida Atlantic,American Athletic,,UConn,FBS Independents,,FAU Stadium,False
 401874406,2026,1,postseason,2026-12-18T19:30:00.000Z,True,False,Alabama,SEC,,Cincinnati,Big 12,,Raymond James Stadium,False
 401874295,2026,1,postseason,2026-12-19T01:00:00.000Z,False,False,BYU,Big 12,,Indiana,Big Ten,,LaVell Edwards Stadium,False

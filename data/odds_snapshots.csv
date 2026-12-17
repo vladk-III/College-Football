@@ -19586,3 +19586,13 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-16T04:06:10.376865-05:00,cfbd,401932016,Fresno State,South Alabama,DraftKings,-4.0,-6.0,55.5,55.5,-180.0,150.0,,,
 2026-12-16T16:57:59.297965-05:00,cfbd,401932016,Fresno State,South Alabama,Bovada,-3.0,-6.0,54.5,55.5,-230.0,190.0,,,
 2026-12-16T16:57:59.297965-05:00,cfbd,401932016,Fresno State,South Alabama,DraftKings,-3.0,-6.0,56.5,55.5,-155.0,130.0,,,
+2026-12-17T13:44:08.204263-05:00,cfbd,401874405,Florida Atlantic,UConn,Bovada,2.0,4.0,67.5,65.5,167.0,-195.0,,,
+2026-12-17T13:44:08.204263-05:00,cfbd,401874405,Florida Atlantic,UConn,DraftKings,2.5,3.0,68.5,65.5,110.0,-130.0,,,
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,fanduel,2.5,,68.5,,106.0,-128.0,2026-12-18T16:00:00Z,-110.0,-110.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,lowvig,2.0,,68.5,,107.0,-127.0,2026-12-18T16:00:00Z,-106.0,-108.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betonlineag,2.0,,68.5,,107.0,-127.0,2026-12-18T16:00:00Z,-110.0,-110.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betrivers,2.0,,68.5,,102.0,-125.0,2026-12-18T16:00:00Z,-110.0,-108.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betus,2.0,,68.5,,105.0,-125.0,2026-12-18T16:00:00Z,-110.0,-110.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,bovada,2.0,,68.5,,107.0,-127.0,2026-12-18T16:00:00Z,-110.0,-110.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,draftkings,2.5,,68.5,,110.0,-130.0,2026-12-18T16:00:00Z,-112.0,-108.0
+2026-12-17T13:44:08.383694-05:00,odds_api,401874405,Florida Atlantic Owls,UConn Huskies,betmgm,2.0,,68.5,,105.0,-125.0,2026-12-18T16:00:00Z,-108.0,-110.0
