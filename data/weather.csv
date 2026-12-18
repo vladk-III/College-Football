@@ -3812,6 +3812,7 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874403,2026,1,Tulsa,Kennesaw State,Cramton Bowl,45.1,,56.0,0.0,,,9.7,,False
 401874404,2026,1,North Texas,Buffalo,Ford Center At The Star,,,,,,,,,False
 401932016,2026,1,Fresno State,South Alabama,Hiram Bithorn Stadium,,,,,,,,,False
+401874405,2026,1,Florida Atlantic,UConn,FAU Stadium,71.4,,84.0,0.0,,,15.3,,False
 401942206,2026,1,Ferris State,Harding,McKinney ISD Stadium,,,,,,,,,False
 401874409,2026,1,Miami (OH),Delaware,Juan Ramón Loubriel Stadium,,,,,,,,,False
 401874412,2026,1,Jacksonville State,Louisiana,Caesars Superdome,72.0,,,0.0,0.0,,0.0,Dome,True
@@ -3819,19 +3820,16 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874426,2026,1,Oregon,Houston,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
 401874430,2026,1,Ole Miss,USC,Allegiant Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874431,2026,1,Missouri,Baylor,NRG Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
-401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,,,,,,,,,False
-401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,,,,,,,,,False
 401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,,,,,,,,,False
-401874405,2026,1,Florida Atlantic,UConn,FAU Stadium,71.4,,84.0,0.0,,,15.3,,False
-401874406,2026,1,Alabama,Cincinnati,Raymond James Stadium,70.8,,46.0,0.0,,,5.9,,False
-401874295,2026,1,BYU,Indiana,LaVell Edwards Stadium,37.7,,34.0,0.0,,,0.7,,False
-401874296,2026,1,Tennessee,Iowa,Neyland Stadium,38.6,,54.0,0.0,,,6.8,,False
-401942197,2026,1,SUNY Cortland,Baldwin Wallace,Stadium Red Field,38.2,,58.0,0.0,,,7.8,,False
-401942196,2026,1,Wisconsin Whitewater,Wheaton (IL),Perkins Stadium,37.6,,77.0,0.0,,,15.6,,False
-401874297,2026,1,Texas,Boise State,DKR-Texas Memorial Stadium,61.2,,33.0,0.0,,,3.8,,False
-401935634,2026,1,South Dakota State,South Dakota,Dana J. Dykhouse Stadium,41.1,,76.0,0.0,,,9.2,,False
-401874298,2026,1,Miami,Texas Tech,Hard Rock Stadium,60.0,,89.0,0.0,,,5.9,,False
-401935635,2026,1,Montana State,Stephen F. Austin,Bobcat Stadium,39.3,,70.0,0.0,,,5.1,,False
+401874406,2026,1,Alabama,Cincinnati,Raymond James Stadium,70.2,,41.0,0.0,,,7.1,,False
+401874295,2026,1,BYU,Indiana,LaVell Edwards Stadium,38.7,,33.0,0.0,,,2.0,,False
+401874296,2026,1,Tennessee,Iowa,Neyland Stadium,38.6,,57.0,0.0,,,5.6,,False
+401942197,2026,1,SUNY Cortland,Baldwin Wallace,Stadium Red Field,38.4,,57.0,0.0,,,5.9,,False
+401942196,2026,1,Wisconsin Whitewater,Wheaton (IL),Perkins Stadium,37.7,,73.0,0.0,,,18.1,,False
+401874297,2026,1,Texas,Boise State,DKR-Texas Memorial Stadium,61.7,,37.0,0.0,,,4.3,,False
+401935634,2026,1,South Dakota State,South Dakota,Dana J. Dykhouse Stadium,43.1,,71.0,0.0,,,7.2,,False
+401874298,2026,1,Miami,Texas Tech,Hard Rock Stadium,60.4,,90.0,0.0,,,4.6,,False
+401935635,2026,1,Montana State,Stephen F. Austin,Bobcat Stadium,39.8,,59.0,0.0,,,11.7,,False
 401874407,2026,1,Middle Tennessee,App State,Brooks Stadium (SC),52.9,,47.0,0.0,,,6.3,,False
 401874408,2026,1,Texas State,Western Michigan,Albertsons Stadium,36.2,,47.0,0.0,,,14.8,,False
 401874410,2026,1,Georgia Southern,Toledo,FBC Mortgage Stadium,68.8,,89.0,0.0,,,9.8,,False
@@ -3839,7 +3837,7 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874413,2026,1,Air Force,UTSA,Amon G. Carter Stadium,50.3,,38.0,0.0,,,12.8,,False
 401915245,2026,1,Oregon State,Stanford,Snapdragon Stadium,58.5,,6.0,0.0,,,8.3,,False
 401874415,2026,1,Tulane,Wyoming,University Stadium (NM),29.7,,29.0,0.0,,,20.2,,False
-401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,77.0,,62.0,0.0,,,12.6,,False
+401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,75.6,,72.0,0.012,,,13.8,,False
 401874417,2026,1,Northwestern,Virginia,Yankee Stadium,41.0,,35.0,0.0,,,17.0,,False
 401874418,2026,1,Pittsburgh,James Madison,Fenway Park,42.6,,39.0,0.0,,,11.7,,False
 401874419,2026,1,North Carolina,Illinois,Bank of America Stadium,48.6,,39.0,0.0,,,3.4,,False
@@ -3854,3 +3852,5 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874429,2026,1,Nebraska,Florida,Raymond James Stadium,68.3,,60.0,0.0,,,12.5,,False
 401874396,2026,1,UCLA,SMU,Sun Bowl,50.4,,29.0,0.0,,,4.1,,False
 401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,72.4,,64.0,0.012,,,13.9,,False
+401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,54.3,,46.0,0.0,,,14.2,,False
+401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,67.1,,15.0,0.0,,,12.5,,False
