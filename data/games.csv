@@ -3817,8 +3817,8 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874405,2026,1,postseason,2026-12-18T16:00:00.000Z,False,False,Florida Atlantic,American Athletic,17.0,UConn,FBS Independents,42.0,FAU Stadium,True
 401874406,2026,1,postseason,2026-12-18T19:30:00.000Z,True,False,Alabama,SEC,37.0,Cincinnati,Big 12,27.0,Raymond James Stadium,True
 401874295,2026,1,postseason,2026-12-19T01:00:00.000Z,False,False,BYU,Big 12,31.0,Indiana,Big Ten,21.0,LaVell Edwards Stadium,True
-401874296,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,Tennessee,SEC,,Iowa,Big Ten,,Neyland Stadium,False
-401942197,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,SUNY Cortland,Empire 8,,Baldwin Wallace,Ohio,,Stadium Red Field,False
+401874296,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,Tennessee,SEC,24.0,Iowa,Big Ten,25.0,Neyland Stadium,True
+401942197,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,SUNY Cortland,Empire 8,56.0,Baldwin Wallace,Ohio,28.0,Stadium Red Field,False
 401942196,2026,1,postseason,2026-12-19T20:00:00.000Z,False,False,Wisconsin Whitewater,Wisconsin,,Wheaton (IL),CCIW,,Perkins Stadium,False
 401874297,2026,1,postseason,2026-12-19T20:30:00.000Z,False,False,Texas,SEC,,Boise State,Pac-12,,DKR-Texas Memorial Stadium,False
 401942206,2026,1,postseason,2026-12-19T21:00:00.000Z,True,False,Ferris State,GLIAC,,Harding,Great American,,McKinney ISD Stadium,False

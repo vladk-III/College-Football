@@ -19699,3 +19699,14 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-19T12:57:40.589106-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betmgm,-7.5,,62.5,,-295.0,240.0,2026-12-20T00:30:00Z,-108.0,-110.0
 2026-12-19T12:57:40.589106-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,bovada,-7.5,,62.5,,-295.0,245.0,2026-12-20T00:30:00Z,-110.0,-110.0
 2026-12-19T12:57:40.589106-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betus,-7.5,,62.5,,-280.0,235.0,2026-12-20T00:30:00Z,-110.0,-110.0
+2026-12-19T17:45:46.248408-05:00,cfbd,401874298,Miami,Texas Tech,DraftKings,-8.5,-6.5,61.5,64.5,-325.0,260.0,,,
+2026-12-19T17:45:46.248408-05:00,cfbd,401874298,Miami,Texas Tech,Bovada,-8.0,-7.0,62.0,63.5,-260.0,215.0,,,
+2026-12-19T17:45:46.248408-05:00,cfbd,401935635,Montana State,Stephen F. Austin,DraftKings,-7.5,-8.5,60.5,58.5,-322.0,245.0,,,
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,draftkings,-8.5,,61.5,,-325.0,260.0,2026-12-20T00:30:00Z,-110.0,-110.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,fanduel,-7.5,,61.5,,-330.0,260.0,2026-12-20T00:30:00Z,-114.0,-115.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,lowvig,-14.5,,56.5,,,,2026-12-20T00:30:00Z,177.0,-220.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betonlineag,-14.5,,56.5,,,,2026-12-20T00:30:00Z,177.0,-220.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betrivers,-7.5,,61.5,,-335.0,250.0,2026-12-20T00:30:00Z,-109.0,-115.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betmgm,-8.0,,61.5,,-325.0,260.0,2026-12-20T00:30:00Z,-110.0,-110.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,bovada,-8.0,,62.0,,-330.0,265.0,2026-12-20T00:30:00Z,-112.0,-110.0
+2026-12-19T17:45:46.434695-05:00,odds_api,401874298,Miami Hurricanes,Texas Tech Red Raiders,betus,-8.0,,61.5,,-340.0,275.0,2026-12-20T00:30:00Z,-110.0,-110.0

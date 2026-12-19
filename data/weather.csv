@@ -3823,21 +3823,21 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874430,2026,1,Ole Miss,USC,Allegiant Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874431,2026,1,Missouri,Baylor,NRG Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874342,2026,1,Georgia,BYU,Mercedes-Benz Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
-401874296,2026,1,Tennessee,Iowa,Neyland Stadium,39.8,,51.0,0.0,,,3.4,,False
-401942197,2026,1,SUNY Cortland,Baldwin Wallace,Stadium Red Field,38.8,,53.0,0.0,,,7.6,,False
-401942196,2026,1,Wisconsin Whitewater,Wheaton (IL),Perkins Stadium,40.6,,70.0,0.0,,,18.7,,False
-401874297,2026,1,Texas,Boise State,DKR-Texas Memorial Stadium,62.9,,35.0,0.0,,,2.9,,False
-401935634,2026,1,South Dakota State,South Dakota,Dana J. Dykhouse Stadium,46.6,,42.0,0.0,,,10.6,,False
-401874298,2026,1,Miami,Texas Tech,Hard Rock Stadium,59.8,,86.0,0.0,,,5.4,,False
-401935635,2026,1,Montana State,Stephen F. Austin,Bobcat Stadium,39.9,,66.0,0.055,,,8.3,,False
-401874407,2026,1,Middle Tennessee,App State,Brooks Stadium (SC),53.8,,44.0,0.0,,,6.1,,False
+401874296,2026,1,Tennessee,Iowa,Neyland Stadium,40.6,,52.0,0.0,,,2.6,,False
+401942197,2026,1,SUNY Cortland,Baldwin Wallace,Stadium Red Field,39.6,,53.0,0.0,,,7.4,,False
+401942196,2026,1,Wisconsin Whitewater,Wheaton (IL),Perkins Stadium,37.4,,72.0,0.0,,,17.8,,False
+401874297,2026,1,Texas,Boise State,DKR-Texas Memorial Stadium,63.5,,41.0,0.0,,,4.6,,False
+401935634,2026,1,South Dakota State,South Dakota,Dana J. Dykhouse Stadium,46.3,,40.0,0.0,,,11.8,,False
+401874298,2026,1,Miami,Texas Tech,Hard Rock Stadium,59.9,,87.0,0.0,,,4.2,,False
+401935635,2026,1,Montana State,Stephen F. Austin,Bobcat Stadium,38.0,,74.0,0.0,,,6.7,,False
+401874407,2026,1,Middle Tennessee,App State,Brooks Stadium (SC),52.6,,55.0,0.0,,,6.9,,False
 401874408,2026,1,Texas State,Western Michigan,Albertsons Stadium,37.6,,38.0,0.0,,,13.3,,False
 401874410,2026,1,Georgia Southern,Toledo,FBC Mortgage Stadium,69.7,,72.0,0.0,,,11.9,,False
 401874411,2026,1,Washington,Arizona State,Independence Stadium,61.8,,92.0,0.0,,,7.6,,False
 401874413,2026,1,Air Force,UTSA,Amon G. Carter Stadium,52.2,,26.0,0.0,,,8.4,,False
 401915245,2026,1,Oregon State,Stanford,Snapdragon Stadium,62.8,,16.0,0.0,,,3.5,,False
 401874415,2026,1,Tulane,Wyoming,University Stadium (NM),34.0,,24.0,0.0,,,10.8,,False
-401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,77.1,,62.0,0.0,,,10.6,,False
+401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,77.7,,58.0,0.0,,,12.3,,False
 401874417,2026,1,Northwestern,Virginia,Yankee Stadium,49.4,,32.0,0.0,,,12.1,,False
 401874418,2026,1,Pittsburgh,James Madison,Fenway Park,49.4,,41.0,0.0,,,10.9,,False
 401874419,2026,1,North Carolina,Illinois,Bank of America Stadium,50.6,,44.0,0.0,,,11.2,,False
