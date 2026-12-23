@@ -3830,7 +3830,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874409,2026,1,postseason,2026-12-22T18:30:00.000Z,True,False,Miami (OH),Mid-American,28.0,Delaware,Conference USA,9.0,Juan Ramón Loubriel Stadium,True
 401874410,2026,1,postseason,2026-12-22T22:00:00.000Z,True,False,Georgia Southern,Sun Belt,21.0,Toledo,Mid-American,13.0,FBC Mortgage Stadium,True
 401874411,2026,1,postseason,2026-12-23T01:30:00.000Z,True,False,Washington,Big Ten,41.0,Arizona State,Big 12,23.0,Independence Stadium,True
-401874412,2026,1,postseason,2026-12-23T19:00:00.000Z,True,False,Jacksonville State,Conference USA,,Louisiana,Sun Belt,,Caesars Superdome,False
+401874412,2026,1,postseason,2026-12-23T19:00:00.000Z,True,False,Jacksonville State,Conference USA,25.0,Louisiana,Sun Belt,31.0,Caesars Superdome,True
 401874413,2026,1,postseason,2026-12-23T22:30:00.000Z,True,False,Air Force,Mountain West,,UTSA,American Athletic,,Amon G. Carter Stadium,False
 401915245,2026,1,postseason,2026-12-24T00:30:00.000Z,True,False,Oregon State,Pac-12,,Stanford,ACC,,Snapdragon Stadium,False
 401874414,2026,1,postseason,2026-12-24T02:00:00.000Z,True,False,New Mexico,Mountain West,,Liberty,Conference USA,,Ford Center At The Star,False
