@@ -3834,7 +3834,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874413,2026,1,postseason,2026-12-23T22:30:00.000Z,True,False,Air Force,Mountain West,31.0,UTSA,American Athletic,7.0,Amon G. Carter Stadium,True
 401915245,2026,1,postseason,2026-12-24T00:30:00.000Z,True,False,Oregon State,Pac-12,35.0,Stanford,ACC,50.0,Snapdragon Stadium,True
 401874414,2026,1,postseason,2026-12-24T02:00:00.000Z,True,False,New Mexico,Mountain West,34.0,Liberty,Conference USA,20.0,Ford Center At The Star,True
-401874415,2026,1,postseason,2026-12-24T19:30:00.000Z,True,False,Tulane,American Athletic,,Wyoming,Mountain West,,University Stadium (NM),False
+401874415,2026,1,postseason,2026-12-24T19:30:00.000Z,True,False,Tulane,American Athletic,26.0,Wyoming,Mountain West,34.0,University Stadium (NM),True
 401874416,2026,1,postseason,2026-12-25T00:00:00.000Z,True,False,UNLV,Mountain West,,San Diego State,Pac-12,,Clarence T.C. Ching Athletics Complex,False
 401874417,2026,1,postseason,2026-12-26T17:00:00.000Z,True,False,Northwestern,Big Ten,,Virginia,ACC,,Yankee Stadium,False
 401874418,2026,1,postseason,2026-12-26T19:00:00.000Z,True,False,Pittsburgh,ACC,,James Madison,Sun Belt,,Fenway Park,False

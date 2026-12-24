@@ -19850,3 +19850,13 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,draftkings,-5.5,,50.5,,-218.0,180.0,2026-12-25T00:00:00Z,-108.0,-118.0
 2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betrivers,-6.0,,50.5,,-235.0,180.0,2026-12-25T00:00:00Z,-109.0,-115.0
 2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betmgm,-5.5,,51.5,,-210.0,175.0,2026-12-25T00:00:00Z,-108.0,-102.0
+2026-12-24T18:53:37.259911-05:00,cfbd,401874416,UNLV,San Diego State,Bovada,-7.0,-3.0,51.0,52.0,-145.0,125.0,,,
+2026-12-24T18:53:37.259911-05:00,cfbd,401874416,UNLV,San Diego State,DraftKings,-7.0,-1.5,50.5,51.5,-278.0,225.0,,,
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,fanduel,-6.5,,50.5,,-265.0,215.0,2026-12-25T00:10:00Z,-120.0,-116.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,lowvig,-7.0,,50.5,,-300.0,245.0,2026-12-25T00:10:00Z,-113.0,-106.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betonlineag,-7.0,,50.5,,-300.0,245.0,2026-12-25T00:10:00Z,-117.0,-108.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betus,-7.0,,50.5,,-300.0,250.0,2026-12-25T00:10:00Z,-110.0,-110.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,bovada,-7.0,,50.5,,-290.0,240.0,2026-12-25T00:10:00Z,-120.0,-115.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,draftkings,-7.0,,50.5,,-278.0,225.0,2026-12-25T00:10:00Z,-110.0,-112.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betrivers,-7.0,,50.5,,-278.0,215.0,2026-12-25T00:10:00Z,-117.0,-115.0
+2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betmgm,-7.0,,50.5,,-285.0,230.0,2026-12-25T00:10:00Z,-112.0,-110.0
