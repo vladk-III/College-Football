@@ -19840,3 +19840,13 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-23T18:56:34.223979-05:00,odds_api,401874415,Tulane Green Wave,Wyoming Cowboys,draftkings,1.5,,46.5,,102.0,-122.0,2026-12-24T19:30:00Z,-110.0,-108.0
 2026-12-23T18:56:34.223979-05:00,odds_api,401874415,Tulane Green Wave,Wyoming Cowboys,betrivers,1.0,,46.5,,-106.0,-117.0,2026-12-24T19:30:00Z,-113.0,-113.0
 2026-12-23T18:56:34.223979-05:00,odds_api,401874415,Tulane Green Wave,Wyoming Cowboys,betmgm,1.5,,46.5,,100.0,-120.0,2026-12-24T19:30:00Z,-108.0,-108.0
+2026-12-24T14:42:48.692210-05:00,cfbd,401874416,UNLV,San Diego State,Bovada,-5.0,-3.0,51.0,52.0,-145.0,125.0,,,
+2026-12-24T14:42:48.692210-05:00,cfbd,401874416,UNLV,San Diego State,DraftKings,-5.5,-1.5,50.5,51.5,-218.0,180.0,,,
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,fanduel,-5.5,,51.5,,-210.0,172.0,2026-12-25T00:00:00Z,-110.0,-106.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,lowvig,-4.5,,51.0,,-215.0,183.0,2026-12-25T00:00:00Z,-113.0,-106.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betonlineag,-5.0,,51.0,,-215.0,183.0,2026-12-25T00:00:00Z,-115.0,-108.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betus,-5.5,,51.0,,-220.0,185.0,2026-12-25T00:00:00Z,-110.0,-110.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,bovada,-5.0,,51.0,,-225.0,185.0,2026-12-25T00:00:00Z,-120.0,-103.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,draftkings,-5.5,,50.5,,-218.0,180.0,2026-12-25T00:00:00Z,-108.0,-118.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betrivers,-6.0,,50.5,,-235.0,180.0,2026-12-25T00:00:00Z,-109.0,-115.0
+2026-12-24T14:42:48.943517-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betmgm,-5.5,,51.5,,-210.0,175.0,2026-12-25T00:00:00Z,-108.0,-102.0
