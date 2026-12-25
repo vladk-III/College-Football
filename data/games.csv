@@ -3817,12 +3817,12 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874405,2026,1,postseason,2026-12-18T16:00:00.000Z,False,False,Florida Atlantic,American Athletic,17.0,UConn,FBS Independents,42.0,FAU Stadium,True
 401874406,2026,1,postseason,2026-12-18T19:30:00.000Z,True,False,Alabama,SEC,37.0,Cincinnati,Big 12,27.0,Raymond James Stadium,True
 401874295,2026,1,postseason,2026-12-19T01:00:00.000Z,False,False,BYU,Big 12,31.0,Indiana,Big Ten,21.0,LaVell Edwards Stadium,True
-401874296,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,Tennessee,SEC,24.0,Iowa,Big Ten,25.0,Neyland Stadium,True
 401942197,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,SUNY Cortland,Empire 8,56.0,Baldwin Wallace,Ohio,28.0,Stadium Red Field,True
+401874296,2026,1,postseason,2026-12-19T17:00:00.000Z,False,False,Tennessee,SEC,24.0,Iowa,Big Ten,25.0,Neyland Stadium,True
 401942196,2026,1,postseason,2026-12-19T20:00:00.000Z,False,False,Wisconsin Whitewater,Wisconsin,31.0,Wheaton (IL),CCIW,0.0,Perkins Stadium,True
 401874297,2026,1,postseason,2026-12-19T20:30:00.000Z,False,False,Texas,SEC,44.0,Boise State,Pac-12,18.0,DKR-Texas Memorial Stadium,True
-401942206,2026,1,postseason,2026-12-19T21:00:00.000Z,True,False,Ferris State,GLIAC,34.0,Harding,Great American,21.0,McKinney ISD Stadium,True
 401935634,2026,1,postseason,2026-12-19T21:00:00.000Z,False,False,South Dakota State,MVFC,38.0,South Dakota,MVFC,14.0,Dana J. Dykhouse Stadium,True
+401942206,2026,1,postseason,2026-12-19T21:00:00.000Z,True,False,Ferris State,GLIAC,34.0,Harding,Great American,21.0,McKinney ISD Stadium,True
 401874298,2026,1,postseason,2026-12-20T00:30:00.000Z,False,False,Miami,ACC,35.0,Texas Tech,Big 12,33.0,Hard Rock Stadium,True
 401935635,2026,1,postseason,2026-12-20T01:00:00.000Z,False,False,Montana State,Big Sky,32.0,Stephen F. Austin,Southland,20.0,Bobcat Stadium,True
 401874407,2026,1,postseason,2026-12-21T16:00:00.000Z,True,False,Middle Tennessee,Conference USA,10.0,App State,Sun Belt,45.0,Brooks Stadium (SC),True
@@ -3835,7 +3835,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401915245,2026,1,postseason,2026-12-24T00:30:00.000Z,True,False,Oregon State,Pac-12,35.0,Stanford,ACC,50.0,Snapdragon Stadium,True
 401874414,2026,1,postseason,2026-12-24T02:00:00.000Z,True,False,New Mexico,Mountain West,34.0,Liberty,Conference USA,20.0,Ford Center At The Star,True
 401874415,2026,1,postseason,2026-12-24T19:30:00.000Z,True,False,Tulane,American Athletic,26.0,Wyoming,Mountain West,34.0,University Stadium (NM),True
-401874416,2026,1,postseason,2026-12-25T00:00:00.000Z,True,False,UNLV,Mountain West,,San Diego State,Pac-12,,Clarence T.C. Ching Athletics Complex,False
+401874416,2026,1,postseason,2026-12-25T00:00:00.000Z,True,False,UNLV,Mountain West,47.0,San Diego State,Pac-12,25.0,Clarence T.C. Ching Athletics Complex,True
 401874417,2026,1,postseason,2026-12-26T17:00:00.000Z,True,False,Northwestern,Big Ten,,Virginia,ACC,,Yankee Stadium,False
 401874418,2026,1,postseason,2026-12-26T19:00:00.000Z,True,False,Pittsburgh,ACC,,James Madison,Sun Belt,,Fenway Park,False
 401874419,2026,1,postseason,2026-12-26T20:30:00.000Z,True,False,North Carolina,ACC,,Illinois,Big Ten,,Bank of America Stadium,False

@@ -19860,3 +19860,23 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,draftkings,-7.0,,50.5,,-278.0,225.0,2026-12-25T00:10:00Z,-110.0,-112.0
 2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betrivers,-7.0,,50.5,,-278.0,215.0,2026-12-25T00:10:00Z,-117.0,-115.0
 2026-12-24T18:53:37.541373-05:00,odds_api,401874416,UNLV Rebels,San Diego State Aztecs,betmgm,-7.0,,50.5,,-285.0,230.0,2026-12-25T00:10:00Z,-112.0,-110.0
+2026-12-25T14:29:23.868525-05:00,cfbd,401874417,Northwestern,Virginia,Bovada,-2.5,1.0,42.0,42.5,-112.0,-108.0,,,
+2026-12-25T14:29:23.868525-05:00,cfbd,401874417,Northwestern,Virginia,DraftKings,-2.5,-1.5,42.5,42.5,-142.0,120.0,,,
+2026-12-25T14:29:23.868525-05:00,cfbd,401874418,Pittsburgh,James Madison,Bovada,6.0,2.5,51.0,54.0,115.0,-135.0,,,
+2026-12-25T14:29:23.868525-05:00,cfbd,401874418,Pittsburgh,James Madison,DraftKings,5.5,2.5,50.5,53.5,185.0,-225.0,,,
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,fanduel,-2.5,,42.5,,-142.0,118.0,2026-12-26T17:00:00Z,-114.0,-115.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,lowvig,-2.5,,43.0,,-140.0,120.0,2026-12-26T17:00:00Z,-114.0,-106.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,betonlineag,-2.5,,43.0,,-140.0,120.0,2026-12-26T17:00:00Z,-122.0,-110.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,betus,-2.5,,43.0,,-140.0,120.0,2026-12-26T17:00:00Z,-120.0,-110.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,bovada,-2.5,,42.0,,-142.0,122.0,2026-12-26T17:00:00Z,-117.0,-112.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,draftkings,-2.5,,42.5,,-142.0,120.0,2026-12-26T17:00:00Z,-115.0,-112.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,betrivers,-2.5,,42.5,,-157.0,125.0,2026-12-26T17:00:00Z,-121.0,-113.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874417,Northwestern Wildcats,Virginia Cavaliers,betmgm,-3.0,,42.5,,-145.0,120.0,2026-12-26T17:00:00Z,-105.0,-110.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,fanduel,5.5,,50.5,,184.0,-225.0,2026-12-26T19:00:00Z,-105.0,-115.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,lowvig,5.5,,50.0,,195.0,-235.0,2026-12-26T19:00:00Z,100.0,-108.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betonlineag,5.5,,50.0,,195.0,-235.0,2026-12-26T19:00:00Z,-104.0,-110.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betus,5.5,,50.0,,195.0,-230.0,2026-12-26T19:00:00Z,-105.0,-110.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,bovada,6.0,,51.0,,185.0,-225.0,2026-12-26T19:00:00Z,-112.0,-105.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,draftkings,5.5,,50.5,,185.0,-225.0,2026-12-26T19:00:00Z,-110.0,-115.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betrivers,5.0,,51.5,,175.0,-225.0,2026-12-26T19:00:00Z,-110.0,-104.0
+2026-12-25T14:29:24.134779-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betmgm,6.0,,50.5,,188.0,-225.0,2026-12-26T19:00:00Z,-110.0,-112.0

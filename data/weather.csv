@@ -3832,6 +3832,8 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874414,2026,1,New Mexico,Liberty,Ford Center At The Star,,,,,,,,,False
 401874413,2026,1,Air Force,UTSA,Amon G. Carter Stadium,46.7,,40.0,0.0,,,15.3,,False
 401915245,2026,1,Oregon State,Stanford,Snapdragon Stadium,61.4,,19.0,0.0,,,6.8,,False
+401874415,2026,1,Tulane,Wyoming,University Stadium (NM),31.6,,24.0,0.0,,,3.8,,False
+401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,77.6,,65.0,0.008,,,10.9,,False
 401874426,2026,1,Oregon,Houston,Alamodome,72.0,,,0.0,0.0,,0.0,Dome,True
 401874299,2026,1,Utah,Miami,State Farm Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874430,2026,1,Ole Miss,USC,Allegiant Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
@@ -3839,24 +3841,22 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874320,2026,1,Notre Dame,Iowa,AT&T Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874342,2026,1,Georgia,BYU,Mercedes-Benz Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401934117,2026,1,Montana State,South Dakota State,FirstBank Stadium,,,,,,,,,False
-401874415,2026,1,Tulane,Wyoming,University Stadium (NM),31.6,,24.0,0.0,,,3.8,,False
-401874416,2026,1,UNLV,San Diego State,Clarence T.C. Ching Athletics Complex,77.6,,65.0,0.008,,,10.9,,False
-401874417,2026,1,Northwestern,Virginia,Yankee Stadium,41.4,,55.0,0.0,,,11.4,,False
-401874418,2026,1,Pittsburgh,James Madison,Fenway Park,44.9,,37.0,0.0,,,10.0,,False
-401874419,2026,1,North Carolina,Illinois,Bank of America Stadium,48.7,,35.0,0.0,,,7.4,,False
-401874420,2026,1,Central Michigan,Marshall,Hancock Whitney Stadium,55.3,,75.0,0.0,,,4.1,,False
-401874422,2026,1,UCF,Minnesota,Mountain America Stadium,63.6,,15.0,0.0,,,2.5,,False
-401874423,2026,1,Virginia Tech,Army,Navy-Marine Corps Memorial Stadium,46.3,,53.0,0.0,,,16.2,,False
-401915453,2026,1,Arizona,Duke,Snapdragon Stadium,70.0,,15.0,0.0,,,2.8,,False
-401874424,2026,1,South Carolina,East Carolina,Protective Stadium,50.2,,41.0,0.0,,,7.0,,False
-401874425,2026,1,Clemson,Oklahoma State,Camping World Stadium,63.6,,50.0,0.0,,,12.6,,False
-401874427,2026,1,Auburn,Louisville,EverBank Stadium,52.9,,34.0,0.0,,,6.5,,False
-401874428,2026,1,Kentucky,Penn State,Nissan Stadium,47.1,,46.0,0.0,,,0.9,,False
-401874429,2026,1,Nebraska,Florida,Raymond James Stadium,56.2,,63.0,0.0,,,7.2,,False
-401874396,2026,1,UCLA,SMU,Sun Bowl,56.1,,48.0,0.0,,,3.2,,False
-401874321,2026,1,Wake Forest,Texas,Rose Bowl,52.8,,73.0,0.024,,,6.5,,False
-401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,52.2,,33.0,0.0,,,11.6,,False
-401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,52.2,,40.0,0.0,,,12.1,,False
-401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,49.1,,70.0,0.067,,,17.6,,False
-401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,42.7,,41.0,0.0,,,6.3,,False
-401946565,2026,1,Wisconsin Whitewater,SUNY Cortland,Salem Stadium,35.0,,71.0,0.0,,,5.8,,False
+401874417,2026,1,Northwestern,Virginia,Yankee Stadium,40.8,,72.0,0.0,,,10.8,,False
+401874418,2026,1,Pittsburgh,James Madison,Fenway Park,41.4,,73.0,0.0,,,10.4,,False
+401874419,2026,1,North Carolina,Illinois,Bank of America Stadium,46.7,,66.0,0.0,,,4.5,,False
+401874420,2026,1,Central Michigan,Marshall,Hancock Whitney Stadium,52.5,,86.0,0.0,,,4.3,,False
+401874422,2026,1,UCF,Minnesota,Mountain America Stadium,66.9,,12.0,0.0,,,2.6,,False
+401874423,2026,1,Virginia Tech,Army,Navy-Marine Corps Memorial Stadium,38.8,,92.0,0.004,,,28.3,,False
+401915453,2026,1,Arizona,Duke,Snapdragon Stadium,70.2,,23.0,0.0,,,7.4,,False
+401874424,2026,1,South Carolina,East Carolina,Protective Stadium,49.1,,51.0,0.0,,,9.5,,False
+401874425,2026,1,Clemson,Oklahoma State,Camping World Stadium,61.2,,37.0,0.0,,,12.5,,False
+401874427,2026,1,Auburn,Louisville,EverBank Stadium,51.5,,38.0,0.0,,,6.5,,False
+401874428,2026,1,Kentucky,Penn State,Nissan Stadium,48.2,,38.0,0.0,,,3.5,,False
+401874429,2026,1,Nebraska,Florida,Raymond James Stadium,63.9,,54.0,0.0,,,5.4,,False
+401874396,2026,1,UCLA,SMU,Sun Bowl,58.6,,35.0,0.0,,,4.5,,False
+401874321,2026,1,Wake Forest,Texas,Rose Bowl,54.6,,79.0,0.004,,,2.4,,False
+401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,66.4,,39.0,0.0,,,5.7,,False
+401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,67.5,,82.0,0.0,,,10.1,,False
+401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,53.4,,74.0,0.039,,,7.7,,False
+401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,54.1,,68.0,0.0,,,7.4,,False
+401946565,2026,1,Wisconsin Whitewater,SUNY Cortland,Salem Stadium,36.7,,46.0,0.0,,,3.2,,False
