@@ -19920,3 +19920,43 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-25T18:41:09.920393-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,draftkings,3.5,,44.5,,145.0,-175.0,2026-12-26T22:30:00Z,-110.0,-112.0
 2026-12-25T18:41:09.920393-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betrivers,3.5,,44.5,,143.0,-180.0,2026-12-26T22:30:00Z,-113.0,-110.0
 2026-12-25T18:41:09.920393-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betmgm,3.5,,44.5,,145.0,-175.0,2026-12-26T22:30:00Z,-108.0,-112.0
+2026-12-26T13:30:42.486019-05:00,cfbd,401874422,UCF,Minnesota,Bovada,-3.5,-3.5,41.5,41.5,-178.0,153.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874422,UCF,Minnesota,DraftKings,-3.5,-3.5,41.5,41.5,-185.0,154.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874419,North Carolina,Illinois,Bovada,-8.0,-3.5,46.0,48.5,-180.0,155.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874419,North Carolina,Illinois,DraftKings,-7.5,-4.0,45.5,48.5,-305.0,245.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874420,Central Michigan,Marshall,Bovada,4.5,2.0,43.0,50.0,110.0,-130.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874420,Central Michigan,Marshall,DraftKings,4.5,2.5,42.5,49.5,164.0,-198.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874418,Pittsburgh,James Madison,Bovada,10.5,2.5,49.0,54.0,115.0,-135.0,,,
+2026-12-26T13:30:42.486019-05:00,cfbd,401874418,Pittsburgh,James Madison,DraftKings,10.5,2.5,48.5,53.5,310.0,-395.0,,,
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,fanduel,10.5,,48.5,,315.0,-410.0,2026-12-26T19:00:00Z,-112.0,-115.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,lowvig,10.5,,48.5,,320.0,-405.0,2026-12-26T19:00:00Z,-111.0,-114.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betonlineag,10.5,,48.5,,320.0,-405.0,2026-12-26T19:00:00Z,-115.0,-115.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betus,10.5,,48.5,,325.0,-405.0,2026-12-26T19:00:00Z,-110.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,bovada,10.5,,49.0,,310.0,-400.0,2026-12-26T19:00:00Z,-110.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,draftkings,10.5,,48.5,,310.0,-395.0,2026-12-26T19:00:00Z,-115.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betrivers,10.0,,48.5,,285.0,-385.0,2026-12-26T19:00:00Z,-113.0,-109.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874418,Pittsburgh Panthers,James Madison Dukes,betmgm,10.5,,48.5,,320.0,-400.0,2026-12-26T19:00:00Z,-110.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,fanduel,-7.5,,46.5,,-315.0,250.0,2026-12-26T20:30:00Z,-110.0,-108.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,lowvig,-7.5,,46.5,,-310.0,252.0,2026-12-26T20:30:00Z,-111.0,-103.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,betonlineag,-7.5,,46.5,,-310.0,252.0,2026-12-26T20:30:00Z,-115.0,-105.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,betus,-7.5,,46.5,,-310.0,255.0,2026-12-26T20:30:00Z,-115.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,bovada,-8.0,,46.5,,-310.0,255.0,2026-12-26T20:30:00Z,-108.0,-112.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,draftkings,-7.5,,45.5,,-305.0,245.0,2026-12-26T20:30:00Z,-112.0,-112.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,betrivers,-7.5,,46.5,,-305.0,230.0,2026-12-26T20:30:00Z,-107.0,-112.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874419,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,-7.5,,46.5,,-300.0,250.0,2026-12-26T20:30:00Z,-110.0,-108.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,fanduel,4.5,,43.5,,176.0,-215.0,2026-12-26T22:30:00Z,-105.0,-104.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,lowvig,4.5,,43.0,,165.0,-190.0,2026-12-26T22:30:00Z,-104.0,-108.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betonlineag,4.5,,43.0,,165.0,-190.0,2026-12-26T22:30:00Z,-108.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betus,4.5,,43.0,,167.0,-195.0,2026-12-26T22:30:00Z,-110.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,bovada,4.5,,43.0,,165.0,-190.0,2026-12-26T22:30:00Z,-108.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,draftkings,4.5,,42.5,,164.0,-198.0,2026-12-26T22:30:00Z,-108.0,-115.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betrivers,4.5,,43.5,,160.0,-200.0,2026-12-26T22:30:00Z,-112.0,-115.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874420,Central Michigan Chippewas,Marshall Thundering Herd,betmgm,5.0,,43.5,,165.0,-200.0,2026-12-26T22:30:00Z,-110.0,-105.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,fanduel,-3.5,,41.5,,-184.0,152.0,2026-12-27T00:30:00Z,-114.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,lowvig,-3.5,,41.5,,-180.0,157.0,2026-12-27T00:30:00Z,-111.0,-114.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,betonlineag,-3.5,,41.5,,-180.0,157.0,2026-12-27T00:30:00Z,-115.0,-115.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,betus,-3.5,,42.0,,-180.0,155.0,2026-12-27T00:30:00Z,-110.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,bovada,-3.5,,41.5,,-180.0,155.0,2026-12-27T00:30:00Z,-112.0,-110.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,draftkings,-3.5,,41.5,,-185.0,154.0,2026-12-27T00:30:00Z,-112.0,-112.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,betrivers,-3.5,,41.5,,-190.0,150.0,2026-12-27T00:30:00Z,-108.0,-108.0
+2026-12-26T13:30:42.708416-05:00,odds_api,401874422,UCF Knights,Minnesota Golden Gophers,betmgm,-3.5,,41.5,,-185.0,150.0,2026-12-27T00:30:00Z,-110.0,-110.0
