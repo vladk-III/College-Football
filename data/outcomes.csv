@@ -11109,3 +11109,135 @@ game_id,home_team,away_team,home_points,away_points,total_points,margin,provider
 401874298,Miami,Texas Tech,35,33,68,2,lowvig,-14.5,away_cover,56.5,over,,home_win
 401935635,Montana State,Stephen F. Austin,32,20,52,12,DraftKings,-7.5,home_cover,60.5,under,-322.0,home_win
 401874407,Middle Tennessee,App State,10,45,55,-35,none,,,,,,
+401874408,Texas State,Western Michigan,65,17,82,48,none,,,,,,
+401874409,Miami (OH),Delaware,28,9,37,19,none,,,,,,
+401874410,Georgia Southern,Toledo,21,13,34,8,Bovada,-11.0,away_cover,51.0,under,-260.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,DraftKings,-10.5,away_cover,50.5,under,-440.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,betmgm,-11.0,away_cover,50.5,under,-450.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,betonlineag,-10.5,away_cover,51.0,under,-425.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,betrivers,-12.5,away_cover,51.5,under,-590.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,betus,-10.5,away_cover,51.0,under,-440.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,bovada,-11.0,away_cover,51.0,under,-440.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,draftkings,-10.5,away_cover,50.5,under,-440.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,fanduel,-10.5,away_cover,51.5,under,-450.0,home_win
+401874410,Georgia Southern,Toledo,21,13,34,8,lowvig,-10.5,away_cover,51.0,under,-425.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,Bovada,-9.0,home_cover,47.5,over,-195.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,DraftKings,-9.5,home_cover,47.5,over,-355.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,betmgm,-9.5,home_cover,47.5,over,-375.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,betonlineag,-9.5,home_cover,47.0,over,-365.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,betrivers,-10.0,home_cover,46.5,over,-400.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,betus,-9.5,home_cover,47.0,over,-360.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,bovada,-9.5,home_cover,47.5,over,-370.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,draftkings,-9.5,home_cover,47.5,over,-355.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,fanduel,-9.5,home_cover,47.5,over,-375.0,home_win
+401874411,Washington,Arizona State,41,23,64,18,lowvig,-9.5,home_cover,47.0,over,-365.0,home_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,Bovada,3.0,away_cover,49.0,over,-120.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,DraftKings,3.0,away_cover,49.5,over,136.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,betmgm,3.0,away_cover,48.5,over,130.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,betonlineag,3.0,away_cover,49.0,over,138.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,betrivers,2.5,away_cover,48.5,over,120.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,betus,3.0,away_cover,49.0,over,134.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,bovada,3.0,away_cover,49.0,over,132.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,draftkings,3.0,away_cover,49.5,over,136.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,fanduel,2.5,away_cover,48.5,over,125.0,away_win
+401874412,Jacksonville State,Louisiana,25,31,56,-6,lowvig,3.0,away_cover,49.0,over,138.0,away_win
+401874413,Air Force,UTSA,31,7,38,24,Bovada,-9.5,home_cover,53.5,under,-280.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,DraftKings,-9.5,home_cover,53.5,under,-345.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,betmgm,-9.5,home_cover,52.5,under,-350.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,betonlineag,-9.0,home_cover,53.0,under,-335.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,betrivers,-10.0,home_cover,53.5,under,-420.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,betus,-10.0,home_cover,53.5,under,-350.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,bovada,-9.0,home_cover,53.5,under,-340.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,draftkings,-9.5,home_cover,53.5,under,-345.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,fanduel,-9.5,home_cover,53.5,under,-330.0,home_win
+401874413,Air Force,UTSA,31,7,38,24,lowvig,-9.0,home_cover,53.0,under,-335.0,home_win
+401915245,Oregon State,Stanford,35,50,85,-15,Bovada,-1.5,away_cover,65.5,over,-122.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,DraftKings,-1.5,away_cover,65.5,over,-118.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,betmgm,-1.5,away_cover,65.5,over,-118.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,betonlineag,-2.0,away_cover,65.5,over,-125.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,betrivers,-1.0,away_cover,64.5,over,-118.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,betus,-1.5,away_cover,65.5,over,-120.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,bovada,-1.5,away_cover,65.5,over,-115.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,draftkings,-1.5,away_cover,65.5,over,-118.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,fanduel,-1.5,away_cover,64.5,over,-118.0,away_win
+401915245,Oregon State,Stanford,35,50,85,-15,lowvig,-2.0,away_cover,65.5,over,-125.0,away_win
+401874414,New Mexico,Liberty,34,20,54,14,Bovada,3.0,home_cover,45.5,over,112.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,DraftKings,3.0,home_cover,45.5,over,130.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,betmgm,3.0,home_cover,45.5,over,130.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,betonlineag,2.5,home_cover,45.0,over,130.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,betrivers,3.0,home_cover,45.5,over,125.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,betus,3.0,home_cover,45.5,over,129.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,bovada,3.0,home_cover,45.5,over,138.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,draftkings,3.0,home_cover,45.5,over,130.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,fanduel,2.5,home_cover,45.5,over,130.0,home_win
+401874414,New Mexico,Liberty,34,20,54,14,lowvig,3.0,home_cover,45.0,over,130.0,home_win
+401874415,Tulane,Wyoming,26,34,60,-8,Bovada,2.0,away_cover,46.5,over,138.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,DraftKings,1.5,away_cover,46.5,over,102.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,betmgm,1.5,away_cover,46.5,over,100.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,betonlineag,1.5,away_cover,46.0,over,102.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,betrivers,1.0,away_cover,46.5,over,-106.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,betus,1.5,away_cover,46.0,over,100.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,bovada,2.0,away_cover,46.5,over,105.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,draftkings,1.5,away_cover,46.5,over,102.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,fanduel,1.5,away_cover,46.5,over,105.0,away_win
+401874415,Tulane,Wyoming,26,34,60,-8,lowvig,1.5,away_cover,46.0,over,102.0,away_win
+401874416,UNLV,San Diego State,47,25,72,22,Bovada,-7.0,home_cover,51.0,over,-145.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,DraftKings,-7.0,home_cover,50.5,over,-278.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,betmgm,-7.0,home_cover,50.5,over,-285.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,betonlineag,-7.0,home_cover,50.5,over,-300.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,betrivers,-7.0,home_cover,50.5,over,-278.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,betus,-7.0,home_cover,50.5,over,-300.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,bovada,-7.0,home_cover,50.5,over,-290.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,draftkings,-7.0,home_cover,50.5,over,-278.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,fanduel,-6.5,home_cover,50.5,over,-265.0,home_win
+401874416,UNLV,San Diego State,47,25,72,22,lowvig,-7.0,home_cover,50.5,over,-300.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,Bovada,-2.5,home_cover,42.0,under,-112.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,DraftKings,-2.5,home_cover,42.5,under,-135.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,betmgm,-3.0,home_cover,42.5,under,-140.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,betonlineag,-2.5,home_cover,42.5,under,-140.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,betrivers,-2.5,home_cover,42.5,under,-157.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,betus,-2.5,home_cover,42.5,under,-140.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,bovada,-2.5,home_cover,42.0,under,-142.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,draftkings,-2.5,home_cover,42.5,under,-135.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,fanduel,-2.5,home_cover,42.5,under,-142.0,home_win
+401874417,Northwestern,Virginia,20,14,34,6,lowvig,-2.5,home_cover,42.5,under,-140.0,home_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,Bovada,10.5,away_cover,49.0,under,115.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,DraftKings,10.5,away_cover,48.5,under,310.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,betmgm,10.5,away_cover,48.5,under,320.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,betonlineag,10.5,away_cover,48.5,under,320.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,betrivers,10.0,away_cover,48.5,under,285.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,betus,10.5,away_cover,48.5,under,325.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,bovada,10.5,away_cover,49.0,under,310.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,draftkings,10.5,away_cover,48.5,under,310.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,fanduel,10.5,away_cover,48.5,under,315.0,away_win
+401874418,Pittsburgh,James Madison,17,31,48,-14,lowvig,10.5,away_cover,48.5,under,320.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,Bovada,-8.0,away_cover,46.0,over,-180.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,DraftKings,-7.5,away_cover,45.5,over,-305.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,betmgm,-7.5,away_cover,46.5,over,-300.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,betonlineag,-7.5,away_cover,46.5,over,-310.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,betrivers,-7.5,away_cover,46.5,over,-305.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,betus,-7.5,away_cover,46.5,over,-310.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,bovada,-8.0,away_cover,46.5,over,-310.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,draftkings,-7.5,away_cover,45.5,over,-305.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,fanduel,-7.5,away_cover,46.5,over,-315.0,away_win
+401874419,North Carolina,Illinois,14,35,49,-21,lowvig,-7.5,away_cover,46.5,over,-310.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,Bovada,4.5,away_cover,43.0,over,110.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,DraftKings,4.5,away_cover,42.5,over,164.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,betmgm,5.0,away_cover,43.5,over,165.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,betonlineag,4.5,away_cover,43.0,over,165.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,betrivers,4.5,away_cover,43.5,over,160.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,betus,4.5,away_cover,43.0,over,167.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,bovada,4.5,away_cover,43.0,over,165.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,draftkings,4.5,away_cover,42.5,over,164.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,fanduel,4.5,away_cover,43.5,over,176.0,away_win
+401874420,Central Michigan,Marshall,24,41,65,-17,lowvig,4.5,away_cover,43.0,over,165.0,away_win
+401874422,UCF,Minnesota,24,3,27,21,Bovada,-3.0,home_cover,42.0,under,-178.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,DraftKings,-3.0,home_cover,41.5,under,-166.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,betmgm,-3.0,home_cover,41.5,under,-160.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,betonlineag,-3.0,home_cover,41.5,under,-160.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,betrivers,-3.5,home_cover,41.5,under,-182.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,betus,-3.0,home_cover,41.5,under,-170.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,bovada,-3.0,home_cover,42.0,under,-160.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,draftkings,-3.0,home_cover,41.5,under,-166.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,fanduel,-3.5,home_cover,41.5,under,-156.0,home_win
+401874422,UCF,Minnesota,24,3,27,21,lowvig,-3.0,home_cover,41.5,under,-160.0,home_win
