@@ -3841,7 +3841,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874419,2026,1,postseason,2026-12-26T20:30:00.000Z,True,False,North Carolina,ACC,14.0,Illinois,Big Ten,35.0,Bank of America Stadium,True
 401874420,2026,1,postseason,2026-12-26T22:30:00.000Z,True,False,Central Michigan,Mid-American,24.0,Marshall,Sun Belt,41.0,Hancock Whitney Stadium,True
 401874422,2026,1,postseason,2026-12-27T00:30:00.000Z,True,False,UCF,Big 12,24.0,Minnesota,Big Ten,3.0,Mountain America Stadium,True
-401874423,2026,1,postseason,2026-12-28T19:00:00.000Z,True,False,Virginia Tech,ACC,,Army,American Athletic,,Navy-Marine Corps Memorial Stadium,False
+401874423,2026,1,postseason,2026-12-28T19:00:00.000Z,True,False,Virginia Tech,ACC,18.0,Army,American Athletic,34.0,Navy-Marine Corps Memorial Stadium,True
 401915453,2026,1,postseason,2026-12-28T22:00:00.000Z,True,False,Arizona,Big 12,,Duke,ACC,,Snapdragon Stadium,False
 401874424,2026,1,postseason,2026-12-29T19:00:00.000Z,True,False,South Carolina,SEC,,East Carolina,American Athletic,,Protective Stadium,False
 401874425,2026,1,postseason,2026-12-29T22:30:00.000Z,True,False,Clemson,ACC,,Oklahoma State,Big 12,,Camping World Stadium,False
