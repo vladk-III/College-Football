@@ -3847,7 +3847,7 @@ game_id,season,week,season_type,start_date,neutral_site,conference_game,home_tea
 401874425,2026,1,postseason,2026-12-29T22:30:00.000Z,True,False,Clemson,ACC,21.0,Oklahoma State,Big 12,44.0,Camping World Stadium,True
 401874426,2026,1,postseason,2026-12-30T02:00:00.000Z,True,False,Oregon,Big Ten,38.0,Houston,Big 12,16.0,Alamodome,True
 401874427,2026,1,postseason,2026-12-30T16:30:00.000Z,True,False,Auburn,SEC,61.0,Louisville,ACC,17.0,EverBank Stadium,True
-401874428,2026,1,postseason,2026-12-30T20:00:00.000Z,True,False,Kentucky,SEC,,Penn State,Big Ten,,Nissan Stadium,False
+401874428,2026,1,postseason,2026-12-30T20:00:00.000Z,True,False,Kentucky,SEC,20.0,Penn State,Big Ten,27.0,Nissan Stadium,True
 401874299,2026,1,postseason,2026-12-31T00:30:00.000Z,True,False,Utah,Big 12,,Miami,ACC,,State Farm Stadium,False
 401874429,2026,1,postseason,2026-12-31T17:00:00.000Z,True,False,Nebraska,Big Ten,,Florida,SEC,,Raymond James Stadium,False
 401874396,2026,1,postseason,2026-12-31T19:00:00.000Z,True,False,UCLA,Big Ten,,SMU,ACC,,Sun Bowl,False
