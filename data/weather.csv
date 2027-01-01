@@ -3853,10 +3853,10 @@ game_id,season,week,home_team,away_team,venue,temperature,dewpoint,humidity,prec
 401874431,2026,1,Missouri,Baylor,NRG Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874320,2026,1,Notre Dame,Iowa,AT&T Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
 401874342,2026,1,Georgia,BYU,Mercedes-Benz Stadium,72.0,,,0.0,0.0,,0.0,Dome,True
-401874321,2026,1,Wake Forest,Texas,Rose Bowl,53.2,,95.0,0.764,,,10.3,,False
-401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,62.1,,34.0,0.0,,,5.5,,False
-401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,68.3,,66.0,0.0,,,13.8,,False
-401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,56.1,,55.0,0.051,,,19.1,,False
-401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,57.4,,97.0,0.0,,,4.1,,False
-401946565,2026,1,Wisconsin Whitewater,SUNY Cortland,Salem Stadium,35.1,,65.0,0.0,,,1.5,,False
-401934117,2026,1,Montana State,South Dakota State,FirstBank Stadium,56.5,,79.0,0.0,,,10.7,,False
+401874432,2026,1,Wisconsin,Oklahoma,Camping World Stadium,65.1,,40.0,0.0,,,6.5,,False
+401874433,2026,1,Louisiana Tech,Memphis,Gerald J. Ford Stadium,68.2,,77.0,0.0,,,12.8,,False
+401874321,2026,1,Wake Forest,Texas,Rose Bowl,54.3,,58.0,0.0,,,13.8,,False
+401923399,2026,1,North Dakota State,Ohio,Arizona Stadium,52.6,,71.0,0.0,,,13.3,,False
+401874395,2026,1,LSU,Iowa State,Simmons Bank Liberty Stadium,53.5,,93.0,0.0,,,5.8,,False
+401946565,2026,1,Wisconsin Whitewater,SUNY Cortland,Salem Stadium,34.6,,63.0,0.0,,,2.4,,False
+401934117,2026,1,Montana State,South Dakota State,FirstBank Stadium,48.6,,92.0,0.047,,,9.2,,False

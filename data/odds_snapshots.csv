@@ -20176,3 +20176,40 @@ snapshot_ts,source,game_id,home_team,away_team,provider,spread,spread_open,over_
 2026-12-31T20:10:53.898492-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betrivers,3.5,,43.5,,145.0,-182.0,2027-01-02T01:00:00Z,-115.0,-113.0
 2026-12-31T20:10:53.898492-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betus,3.5,,43.5,,146.0,-170.0,2027-01-02T01:00:00Z,-115.0,-110.0
 2026-12-31T20:10:53.898492-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betmgm,3.5,,43.5,,145.0,-175.0,2027-01-02T01:00:00Z,-110.0,-112.0
+2027-01-01T16:03:59.980723-05:00,cfbd,401874432,Wisconsin,Oklahoma,Bovada,1.5,5.0,38.0,37.5,176.0,-215.0,,,
+2027-01-01T16:03:59.980723-05:00,cfbd,401874432,Wisconsin,Oklahoma,DraftKings,1.5,5.5,37.5,37.5,110.0,-130.0,,,
+2027-01-01T16:03:59.980723-05:00,cfbd,401874433,Louisiana Tech,Memphis,Bovada,11.5,-2.5,55.0,59.5,-142.0,122.0,,,
+2027-01-01T16:03:59.980723-05:00,cfbd,401874433,Louisiana Tech,Memphis,DraftKings,11.5,-2.5,54.5,59.5,340.0,-440.0,,,
+2027-01-01T16:03:59.980723-05:00,cfbd,401874321,Wake Forest,Texas,DraftKings,3.5,3.5,49.5,51.5,142.0,-170.0,,,
+2027-01-01T16:03:59.980723-05:00,cfbd,401874321,Wake Forest,Texas,Bovada,3.5,3.0,50.5,51.0,,,,,
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,draftkings,-18.5,,48.5,,-1200.0,750.0,2027-01-01T21:10:00Z,-112.0,-112.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,betonlineag,-18.0,,48.5,,-1100.0,709.0,2027-01-01T21:10:00Z,-110.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,lowvig,-18.0,,48.5,,-1100.0,709.0,2027-01-01T21:10:00Z,-106.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,fanduel,-18.5,,48.5,,-1450.0,810.0,2027-01-01T21:10:00Z,-108.0,-114.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,bovada,-19.0,,48.5,,-1200.0,750.0,2027-01-01T21:10:00Z,-108.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,betmgm,-18.5,,48.5,,-1100.0,775.0,2027-01-01T21:10:00Z,-108.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874342,Georgia Bulldogs,BYU Cougars,betus,-18.0,,48.5,,-977.0,647.0,2027-01-01T21:10:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,fanduel,2.5,,38.5,,104.0,-125.0,2027-01-02T17:00:00Z,-115.0,-106.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,betonlineag,2.0,,37.5,,115.0,-135.0,2027-01-02T17:00:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,lowvig,2.0,,37.5,,115.0,-135.0,2027-01-02T17:00:00Z,-103.0,-108.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,betus,2.0,,38.0,,115.0,-135.0,2027-01-02T17:00:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,bovada,1.5,,38.0,,102.0,-122.0,2027-01-02T17:00:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,draftkings,1.5,,37.5,,110.0,-130.0,2027-01-02T17:00:00Z,-105.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,betrivers,1.0,,38.5,,-104.0,-121.0,2027-01-02T17:00:00Z,-109.0,-106.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874432,Wisconsin Badgers,Oklahoma Sooners,betmgm,2.0,,37.5,,105.0,-125.0,2027-01-02T17:00:00Z,-108.0,-112.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,fanduel,11.5,,54.5,,365.0,-490.0,2027-01-02T21:00:00Z,-105.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,betonlineag,11.5,,54.5,,340.0,-435.0,2027-01-02T21:00:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,lowvig,11.5,,54.5,,340.0,-435.0,2027-01-02T21:00:00Z,-106.0,-108.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,betus,11.5,,54.5,,340.0,-435.0,2027-01-02T21:00:00Z,-110.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,bovada,11.5,,55.0,,350.0,-450.0,2027-01-02T21:00:00Z,-110.0,-108.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,draftkings,11.5,,54.5,,340.0,-440.0,2027-01-02T21:00:00Z,-112.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,betrivers,11.5,,54.5,,310.0,-435.0,2027-01-02T21:00:00Z,-112.0,-121.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874433,Louisiana Tech Bulldogs,Memphis Tigers,betmgm,11.5,,54.5,,350.0,-450.0,2027-01-02T21:00:00Z,-108.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,draftkings,3.5,,49.5,,142.0,-170.0,2027-01-02T21:00:00Z,-115.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betonlineag,3.0,,49.5,,148.0,-168.0,2027-01-02T21:00:00Z,-105.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,lowvig,3.0,,49.5,,148.0,-168.0,2027-01-02T21:00:00Z,-101.0,-108.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,fanduel,3.5,,49.5,,138.0,-166.0,2027-01-02T21:00:00Z,-116.0,-115.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,bovada,3.5,,50.5,,145.0,-170.0,2027-01-02T21:00:00Z,-115.0,-108.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betrivers,3.0,,49.5,,140.0,-175.0,2027-01-02T21:00:00Z,-105.0,-109.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betus,3.0,,49.5,,146.0,-170.0,2027-01-02T21:00:00Z,-105.0,-110.0
+2027-01-01T16:04:00.241255-05:00,odds_api,401874321,Wake Forest Demon Deacons,Texas Longhorns,betmgm,3.0,,49.5,,140.0,-165.0,2027-01-02T21:00:00Z,-102.0,-110.0
